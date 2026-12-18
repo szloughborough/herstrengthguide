@@ -4,6 +4,7 @@ from html import escape
 import json,re,sys
 sys.path.insert(0,str(Path(__file__).parent.parent/'.phase2-browser-tools'))
 from bs4 import BeautifulSoup
+from product_showcase import render
 
 ROOT=Path(__file__).parent
 AMAZON={
@@ -152,9 +153,12 @@ def apply(pages,out,only=None):
         heading=soup.new_tag('h2');heading.string='Make the version match first';final.append(heading)
         p=soup.new_tag('p');p.string='Use the exact label and the limitations above to decide whether this profile fits your shortlist.';final.append(p)
         a=soup.new_tag('a',href='#purchase-decision',attrs={'class':'button'});a.string='Check purchase options' if buy else 'Return to version summary';final.append(a);main.append(final)
+        render(main,asin,facts,PREPARATION,MISMATCH)
         h=h[:match.start()]+str(main)+h[match.end():]
-        h=h.replace('</head>','<link rel="stylesheet" href="/product-layout.css?v=20261218"></head>')
+        h=h.replace('</head>','<link rel="stylesheet" href="/product-layout.css?v=showcase2"><script defer src="/product-gallery.js?v=2"></script></head>')
+        h=h.replace('</header>','</header><div class="guide-strip">Strength &amp; supplement guides for women 40+</div>',1)
         pages[path]=h
         report.append({'asin':asin,'path':path,'matched_image':bool(img),'amazon_version_match':asin not in MISMATCH,'purchase_link':bool(buy),'gallery_images':1 if img else 0})
-    (out/'product-layout.css').write_text((ROOT/'product-layout.css').read_text(encoding='utf-8'),encoding='utf-8')
+    for asset in ['product-layout.css','product-gallery.js']:
+        (out/asset).write_text((ROOT/asset).read_text(encoding='utf-8'),encoding='utf-8')
     (ROOT/'docs/product-layout-20261218.json').write_text(json.dumps(report,indent=2),encoding='utf-8')

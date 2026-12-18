@@ -52,7 +52,7 @@ for asin, path in paths.items():
     if asin == 'B005P0JMH2':
         assert 'A plant-based label is not proof' not in body
     if asin == 'B07176RL5T':
-        assert len(re.findall('<h2[^>]*>[^<]*375g', body)) >= 2
+        assert sum('375g' in plain(h) for h in re.findall(r'<h2\b[^>]*>(.*?)</h2>', body, re.S)) >= 2
         assert all(x in body for x in ['375g ÷ 15', 'not a verified scoop label', '814784024295', '750g label review'])
         assert '<td>Unflavored 375g · 15 servings</td>' in body
     if asin in ['B07HHJ1CHX', 'B0F978DLDW', 'B005P0JMH2', 'B09K29LFJV', 'B07176RL5T']:
