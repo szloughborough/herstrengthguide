@@ -12,13 +12,13 @@ SWEET = '/guides/without-sweeteners/'
 COPY = {
 'B0F7J5CC4X': (
  'French Vanilla and 30 servings identify this whey concentrate listing. Compare it with isolate or an unflavored powder around your meals; the available descriptive copy mixes flavors, so the current French Vanilla ingredient panel remains essential.',
- 'Whey concentrate vs isolate: which French Vanilla label are you comparing?',
- 'Keep the source and flavor separate. This is whey concentrate in French Vanilla, while the unflavored Whey+ profile describes isolate. Retailer copy that mentions chocolate does not settle the ingredients in either vanilla product. Match the current package before comparing nutrition.',
- 'The retailer listing image identifies French Vanilla whey concentrate in a 30-serving package. Those details separate this listing from unflavored isolate, egg protein and casein. Some accompanying copy mentions chocolate, so we leave exact nutrition unresolved rather than carrying another flavor’s values into this profile.'),
+ 'How can I compare flavored concentrate with plain isolate?',
+ 'If you want to know what changing the whey type costs, compare the same flavor in both forms. Moving from French Vanilla concentrate to unflavored isolate changes the recipe as well as the whey type.',
+ 'An earlier listing image showed French Vanilla concentrate in a 30-serving package. The December check found Salted Caramel at the same listing. A flavor change can also change the sweeteners and nutrition, so the old photo can identify the product you wanted but cannot confirm what will arrive.'),
 'B01EXHI95S': (
  'Whey+ is the unflavored isolate profile in this comparison. The available retailer fields disagree on protein grams, and the available product image shows a different flavor. We leave those details unresolved and provide no purchase link for this version.',
  'Which Whey+ Unflavored fields still need checking?',
- 'Confirm the current unflavored nutrition panel before comparing this isolate with concentrate. A conflicting protein figure cannot support an equal-protein cost calculation. The text-only hero deliberately avoids presenting a flavored tub as this product.',
+ 'Check the protein grams, the weight of a serving and the number of servings on the unflavored tub. Use all three figures from one label. The Strawberry Banana product photo cannot confirm the unflavored recipe.',
  'This profile identifies milk-derived whey isolate in an unflavored, 30-serving listing. The category differs from whey concentrate, but that distinction does not resolve conflicting retailer nutrition fields. We do not publish a protein figure or use a different-flavor image as evidence for the package described here.'),
 'B07HHJ1CHX': (
  'Casein+ French Vanilla uses milk-derived micellar casein. If you already use whey, compare the protein source and the current flavor panel before adding a second tub. This page does not infer a benefit from the source name or make an absorption-speed claim.',
@@ -104,6 +104,9 @@ def apply(pages, out):
             h = h.replace('Milk-derived whey is not an alternative for milk-protein allergy.', 'This product uses egg-white protein; check the egg-allergen information on the current tub.')
         if asin == 'B005P0JMH2':
             h = h.replace('A plant-based label is not proof that a product is free from every allergen. ', '')
+            h = h.replace('<td>Milk-derived whey concentrate</td>', '<td>Milk-derived whey (see the ingredient discrepancy below)</td>')
+        if asin == 'B0F7J5CC4X':
+            h = h.replace(escape(values[4]), 'Earlier French Vanilla imagery and chocolate copy conflict with the current Salted Caramel listing. Confirm the selected flavor before relying on any nutrition figures.')
         replacements = {
             'the title and inspected image identify vanilla': 'the retailer title and listing image identify French Vanilla',
             'The inspected package identifies whey concentrate and French Vanilla.': 'The label image in the retailer listing identifies whey concentrate and French Vanilla.',

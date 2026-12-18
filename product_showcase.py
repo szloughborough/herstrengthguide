@@ -3,6 +3,7 @@ from html import escape
 from bs4 import BeautifulSoup
 from pathlib import Path
 from PIL import Image
+from product_guidance import GUIDANCE, SOURCES
 
 # Display facts are scoped to the listed flavor. See catalog-expansion.json,
 # product_refresh.py and the dated Amazon snapshot in product_layout.py.
@@ -43,6 +44,8 @@ def pack(asin, facts):
 
 def render(main, asin, facts, prep, mismatch):
     v=facts[asin]
+    advice=GUIDANCE[asin]
+    reference,source_title=SOURCES[advice.source]
     short,number,unit,source,feature,peer=DATA[asin]
     other,qty,context,other_source,other_feature,_=DATA[peer]
     other_url='/products/'+facts[peer][0]+'/'
@@ -55,7 +58,7 @@ def render(main, asin, facts, prep, mismatch):
     h1=hero.h1.extract()
     guide=hero.select_one('a[href^="/guides/"]').extract()
     guide.attrs.pop('class',None)
-    guide.string='Read the buying guide →'
+    guide['href'],guide.string=advice.link
     picture=hero.select_one('.pdp-image-link')
     first=picture.extract() if picture else '<span class="unverified">Whey+<small>Unflavored isolate<br>Matching photo unavailable</small></span>'
     hero.clear()
@@ -67,11 +70,8 @@ def render(main, asin, facts, prep, mismatch):
     method=articles.select_one('.pdp-method').extract()
     overview=articles.select_one(':scope > .pdp-detail-block')
     if overview and overview.h2.text=='Product overview':
-        note=overview.p.extract()
         overview.decompose()
-    else:
-        note=fragment(f'<p>{escape(v[6])}</p>')
-    flavor=v[2].split(' · ')[0]
+    note=fragment(f'<p>{escape(advice.answer)}</p>')
     # The five gallery views use the original packshot, editorial graphics and a guide photo.
     cover=f'<span class="cover">{first}</span>'
     metric=f'<span class="metric"><b>{number}</b><small>{unit}</small>{current}</span>'
@@ -91,7 +91,7 @@ def render(main, asin, facts, prep, mismatch):
         buy.p.string='This version is for reference only. '+('The linked review covers the 750 g pack.' if asin not in mismatch else 'The Amazon flavor differs.')
     side=f"""<div class="gallery"><div class="stage">{slides}</div>
     <div class="film" role="group" aria-label="Product gallery">{buttons}</div>
-    <aside class="take"><b>Our take</b>{note}{guide}</aside></div>"""
+    <aside class="take"><b>{escape(advice.question)}</b>{note}{guide}</aside></div>"""
     check='Flavor mismatch' if asin in mismatch else 'Amazon listing checked'
     badge=number+' servings' if unit=='servings per pack' else number
     flag='!' if asin in mismatch else '✓'
@@ -101,7 +101,7 @@ def render(main, asin, facts, prep, mismatch):
     <div class="verified {state}"><span aria-hidden="true">{flag}</span> {check} <small>December 18, 2026</small></div>
     <div class="heading">{h1}<strong>{badge}</strong></div>
     <a class="shortcut" href="#purchase-decision">{'See buying options' if active else 'See alternatives'} ↓</a>
-    <p class="lead">{'Milk-derived whey powder' if asin=='B005P0JMH2' else escape(v[3])}</p>
+    <p class="lead">{escape(advice.lead)}</p>
     <ul class="features"><li>{number} {unit}</li><li>{source}</li><li>{feature}</li></ul>
     <h2>{cta}</h2>
     <div class="choices">
@@ -112,20 +112,23 @@ def render(main, asin, facts, prep, mismatch):
     </div>{buy}</div>"""
     hero.append(fragment(side+summary))
     nav=main.select_one('.pdp-section-nav')
-    nav.select_one('[href="#product-fit"]').string='Product features'
+    nav.select_one('[href="#product-fit"]').string='Is it a fit?'
     cards=''.join(f'<a href="{GUIDES[k][1]}">{photo(k)}<b>{GUIDES[k][0]} ↗</b><span>{GUIDES[k][2]}</span></a>' for k in keys)
-    nav.insert_after(fragment(f'<section class="stories"><h2>Strength guides for women over 40</h2><div>{cards}</div></section>'))
-    if unit==context:
+    stories=fragment(f'<section class="stories"><h2>Strength guides for women over 40</h2><div>{cards}</div></section>')
+    if unit==context and number!=qty:
         maximum=max(int(number.split()[0]),int(qty.split()[0]))
         bars=''.join(f'<div><div class="bar" style="height:{int(n.split()[0])*160//maximum}px"><b>{n}</b></div><strong>{name}</strong></div>' for n,name in [(number,short),(qty,other)])
         chart=f'<div class="chart">{bars}</div>'
-        detail={'protein per serving':'Grams of protein per labeled serving. Scoop sizes can vary.', 'creatine per serving':'Both tubs list 60 servings. Compare their mixing directions and the price for the whole tub.', 'servings per pack':'Servings per package. Compare the protein grams on the flavor you choose.'}[unit]
+        chart=f'<div><strong>{unit.capitalize()}</strong>{chart}</div>'
     else:
-        chart=f'<div class="chart pair"><div>{current}<strong>{source}</strong></div><div>{alt}<strong>{other_source}</strong></div></div>'
-        detail='Compare the protein source first. Both options are French Vanilla, with different allergen considerations.'
+        left,right=(feature,other_feature) if creative else (source,other_source)
+        chart=f'<div class="chart pair"><div>{current}<b>{short}</b><strong>{left}</strong></div><div>{alt}<b>{other}</b><strong>{right}</strong></div></div>'
+    detail=escape(advice.comparison)
     compare=f"""<section class="duel"><div><div><h2>{short} vs. {other}</h2><p>{detail}</p><a class="button" href="{other_url}">Explore {other} →</a></div>{chart}</div></section>"""
     fit=articles.select_one('#product-fit').extract()
     blocks=fit.select('section')
+    blocks[0].h2.string=advice.situation
+    blocks[0].p.string=advice.example
     fit.insert(0,fragment(f'<h2>Is {short} a fit for you?</h2>'))
     for block,art in zip(blocks,[photo('training' if creative else 'protein'),metric,photo('types' if creative else 'sweeteners')]):
         block.insert(0,fragment(f'<div class="feature-art">{art}</div>'))
@@ -133,19 +136,25 @@ def render(main, asin, facts, prep, mismatch):
     routine=articles.select_one('#product-routine').extract()
     version=routine.select_one('#version-notes')
     if version: specs.insert(0,version.extract())
-    steps=[('Match the package',v[2]+' · '+v[3]+'.'),('Measure the serving','Use the serving size printed on this package. Scoops can differ between formulas.'),('Mix your drink',prep.get(asin,'Follow the liquid amount and mixing instructions on the current '+flavor+' label.').replace('The retailer directions describe ','Amazon lists '))]
-    if asin in mismatch:
-        steps=[('Check the flavor',feature+'. This guide covers '+flavor+'.'),('Read the ingredient list',source+' contains milk.'),('Check the panel','Confirm the grams of protein per serving on this flavor before comparing prices.')]
-    steps_html=''.join(f'<div><b>Step {i}</b><strong>{a}</strong><p>{b}</p></div>' for i,(a,b) in enumerate(steps,1))
-    routine.insert(0,fragment(f"""<div class="steps"><h2>{'How to check' if asin in mismatch else 'How to use'} {short}</h2>{steps_html}<a class="button" href="#purchase-decision">{'Check purchase options' if active else 'Compare alternatives'} ↑</a></div>"""))
+    steps_html=''.join(f'<div><b>Step {i}</b><strong>{escape(a)}</strong><p>{escape(b)}</p></div>' for i,(a,b) in enumerate(advice.steps,1))
+    routine.insert(0,fragment(f"""<div class="steps"><h2>{escape(advice.steps_title)}</h2>{steps_html}<a class="button" href="#purchase-decision">{'Check purchase options' if active else 'Compare alternatives'} ↑</a></div>"""))
+    old=routine.select_one('.pdp-detail-block')
+    old.h2.string='Further reading'
+    old.p.replace_with(fragment(f'<p><a href="{reference}">{source_title}</a></p>'))
+    old.find_all('p')[-1].decompose()
+    if creative:
+        old.append(fragment('<p>Serving amounts describe the package. For personal advice about creatine and your health or medications, ask your clinician.</p>'))
     if asin in prep: routine.find_all('p',recursive=False)[-1].decompose()
     if picture:
         routine.append(fragment(f'<div aria-hidden="true" class="side-art">{current}{current}</div>'))
     # Group secondary reading into accessible disclosures, keeping native FAQs separate.
     notes=fragment('<div class="notes"><h2>Before you choose</h2></div>').div
+    articles.select_one('.pdp-review-context p').string=advice.review
     for block in list(articles.select(':scope > section')):
         if block.select_one('details') or 'sources and buying guides' in block.h2.text.lower():continue
         heading=block.h2
+        if 'price and availability' in heading.text and not active:
+            block.p.string='There is no verified purchase offer for this package here. Compare alternatives with a matching size and flavor before using their prices.'
         toggle=fragment(f'<button type="button" aria-expanded="true" aria-controls="note-{len(notes.select("button"))}">{escape(heading.text)}</button>').button
         heading.clear()
         heading.append(toggle)
@@ -155,11 +164,12 @@ def render(main, asin, facts, prep, mismatch):
         notes.append(block.extract())
     for item in reversed([fragment(compare),fit,specs,routine,notes]):
         articles.insert(0,item)
+    articles.insert_after(stories)
     method.name='p'
     notes.append(method)
     final=main.select_one('.pdp-final')
     final.h2.string=v[1]
-    final.p.string=v[2]+' · '+source
+    final.p.string=advice.takeaway
     if picture: final.insert(0,fragment(current))
     for image in main.select('img:not([width])'):
         with Image.open(Path(__file__).parent/'dist'/image['src'].lstrip('/')) as asset:
