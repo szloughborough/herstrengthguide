@@ -1,0 +1,15 @@
+{
+  "pages": 29,
+  "unique_descriptions": 29,
+  "schema_pages": 29,
+  "article_pages": 17,
+  "matching_faq_pages": 15,
+  "sitemap_lastmod": 29,
+  "errors": [],
+  "limitations": [
+    "No verified individual author or clinical reviewer supplied",
+    "Original publication dates unknown, omitted",
+    "Product rich-result markup omitted without eligible offers/reviews",
+    "Google Rich Results Test and social debuggers not run"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "captures": [
+    {
+      "path": "/guides/",
+      "width": 1440,
+      "file": "guides-1440.png",
+      "overflow": false
+    },
+    {
+      "path": "/guides/",
+      "width": 768,
+      "file": "guides-768.png",
+      "overflow": false
+    },
+    {
+      "path": "/guides/",
+      "width": 390,
+      "file": "guides-390.png",
+      "overflow": false
+    },
+    {
+      "path": "/protein/",
+      "width": 1440,
+      "file": "protein-1440.png",
+      "overflow": false
+    },
+    {
+      "path": "/protein/",
+      "width": 768,
+      "file": "protein-768.png",
+      "overflow": false
+    },
+    {
+      "path": "/protein/",
+      "width": 390,
+      "file": "protein-390.png",
+      "overflow": false
+    },
+    {
+      "path": "/creatine/",
+      "width": 1440,
+      "file": "creatine-1440.png",
+      "overflow": false
+    },
+    {
+      "path": "/creatine/",
+      "width": 768,
+      "file": "creatine-768.png",
+      "overflow": false
+    },
+    {
+      "path": "/creatine/",
+      "width": 390,
+      "file": "creatine-390.png",
+      "overflow": false
+    },
+    {
+      "path": "/reviews/",
+      "width": 1440,
+      "file": "reviews-1440.png",
+      "overflow": false
+    },
+    {
+      "path": "/reviews/",
+      "width": 768,
+      "file": "reviews-768.png",
+      "overflow": false
+    },
+    {
+      "path": "/reviews/",
+      "width": 390,
+      "file": "reviews-390.png",
+      "overflow": false
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "file": "-1440.png",
+      "overflow": false
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "file": "-768.png",
+      "overflow": false
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "file": "-390.png",
+      "overflow": false
+    }
+  ],
+  "interactions": [],
+  "errors": []
+}

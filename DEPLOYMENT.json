@@ -1,0 +1,178 @@
+{
+  "provider": "Cloudflare Workers",
+  "account": "Szloughborough account",
+  "worker": "her-strength-guide",
+  "url": "https://her-strength-guide.szloughborough.workers.dev/",
+  "deployment_id": "40fa7cff84124df9bd0bc727f25f743f",
+  "source_commit": "22ad718",
+  "github": "https://github.com/szloughborough/herstrengthguide",
+  "indexing": "production index,follow; preview noindex",
+  "custom_domain": "https://herstrengthguide.com",
+  "pages": 29,
+  "product_pages": 11,
+  "affiliate_products": 8,
+  "live_checks": "docs/blog-photos-live-20261211.json",
+  "modified_on": "2026-12-11",
+  "live_verified": true,
+  "product_seo": "11 pages passed emitted-HTML SEO checks",
+  "tracking": {
+    "ga4": "G-D07NWMQE7W",
+    "clarity": "zdr3xzsnwm",
+    "coverage": 29,
+    "gsc": "homepage meta installed; ownership confirmation pending",
+    "dashboard_receipt": "not verified"
+  },
+  "gsc_sitemap": "submitted by user; dashboard status not inspected",
+  "indexing_verified_pages": 29,
+  "content_updated": "2026-12-11",
+  "content_expansion_live": [
+    {
+      "path": "/guides/choosing-protein/",
+      "status": 200,
+      "new_content": true,
+      "index": "index, follow"
+    },
+    {
+      "path": "/guides/creatine-basics/",
+      "status": 200,
+      "new_content": true,
+      "index": "index, follow"
+    },
+    {
+      "path": "/guides/without-sweeteners/",
+      "status": 200,
+      "new_content": true,
+      "index": "index, follow"
+    }
+  ],
+  "serp_gap_refresh": "2026-11-16; 3 representative queries; 6 competitor page inspections; 4 implemented improvements",
+  "serp_gap_live": [
+    {
+      "url": "/guides/choosing-protein/",
+      "status": 200,
+      "content_present": true,
+      "robots": "index, follow"
+    },
+    {
+      "url": "/guides/creatine-basics/",
+      "status": 200,
+      "content_present": true,
+      "robots": "index, follow"
+    },
+    {
+      "url": "/guides/without-sweeteners/",
+      "status": 200,
+      "content_present": true,
+      "robots": "index, follow"
+    },
+    {
+      "url": "/gap-tools.js?v=1",
+      "status": 200,
+      "content_present": true,
+      "robots": "index, follow"
+    }
+  ],
+  "content_visuals": "3 guide decision maps, 3 SVG thumbnails, research snapshot, responsive table cards",
+  "visual_live_checks": [
+    {
+      "url": "/guides/choosing-protein/",
+      "status": 200,
+      "visual_present": true,
+      "index": "index, follow"
+    },
+    {
+      "url": "/guides/creatine-basics/",
+      "status": 200,
+      "visual_present": true,
+      "index": "index, follow"
+    },
+    {
+      "url": "/guides/without-sweeteners/",
+      "status": 200,
+      "visual_present": true,
+      "index": "index, follow"
+    },
+    {
+      "url": "/guides/",
+      "status": 200,
+      "visual_present": true,
+      "index": "index, follow"
+    },
+    {
+      "url": "/assets/creatine-evidence.svg",
+      "status": 200,
+      "visual_present": true,
+      "index": "index, follow"
+    }
+  ],
+  "gsc_refresh": "2026-11-25: screenshot-based, low sample; title, intent and comparison placement update",
+  "gsc_refresh_live": [
+    {
+      "path": "/guides/creatine-basics/",
+      "status": 200,
+      "title": [
+        "Creatine for Women Over 50: Evidence &amp; Product Comparison"
+      ],
+      "index": "index, follow",
+      "guide_link": true
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "title": [
+        "Her Strength Guide | Strength &amp; Supplements for Women 40+"
+      ],
+      "index": "index, follow",
+      "guide_link": true
+    },
+    {
+      "path": "/creatine/",
+      "status": 200,
+      "title": [
+        "Creatine Product Guides | Her Strength Guide"
+      ],
+      "index": "index, follow",
+      "guide_link": true
+    },
+    {
+      "path": "/protein/",
+      "status": 200,
+      "title": [
+        "Protein Powder Types &amp; Product Guides | Her Strength Guide"
+      ],
+      "index": "index, follow",
+      "guide_link": false
+    },
+    {
+      "path": "/training/",
+      "status": 200,
+      "title": [
+        "Beginner Strength Training for Women Over 40 | Her Strength Guide"
+      ],
+      "index": "index, follow",
+      "guide_link": true
+    }
+  ],
+  "audit_fix": "2026-11-27",
+  "audit_live_report": "docs/audit-fix-live-qa.json",
+  "audit_share_image_verified": [
+    "https://herstrengthguide.com/assets/share-default.jpg"
+  ],
+  "impeccable_refinement": "Deployed; 29 HTTP/HTML checks and CSS byte match passed; browser visual QA blocked",
+  "impeccable_live_checks": "website/docs/impeccable-live-qa-20261130.json",
+  "protein_cluster_review": "Four pages updated and live byte-verified; source and QA notes in docs/PROTEIN-CLUSTER-AUDIT-20261130.md",
+  "protein_cluster_live_checks": "website/docs/protein-cluster-live-20261130.json",
+  "cluster_exact_changes": "Implemented and live-verified: three articles, 375g product backlink, product-library contextual link",
+  "cluster_exact_live_checks": "website/docs/cluster-exact-live-20261130.json",
+  "product_refresh": "11 product guides updated; 29 live page byte matches verified",
+  "product_refresh_checks": "website/docs/product-refresh-live-20261130.json",
+  "purchase_entries": 8,
+  "sitewide_audit": "29 pages passed emitted-HTML checks and live byte matching; URL normalization and www binding added",
+  "sitewide_live_checks": "website/docs/sitewide-live-20261130.json",
+  "training_expansion": "1290-word sourced orientation and original downloadable blank CSV; article/index image and internal links",
+  "autonomous_followup_live_checks": "website/docs/autonomous-followup-live-20261130.json",
+  "content_gap_refresh": "Six articles and three topic hubs updated; product template reference documented only, not implemented",
+  "article_images": "Five original responsive article diagrams; existing training photography retained; 15 assets; article/list/sharing integration",
+  "blog_card_images": "Five AI-generated fictional editorial photographs; original real training photograph retained; diagrams remain in articles; 78 resources verified",
+  "github_sync": "2026-12-18: source snapshot via GitHub connector; screenshots and original large generated PNGs retained locally"
+}

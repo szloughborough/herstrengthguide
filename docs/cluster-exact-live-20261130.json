@@ -1,0 +1,50 @@
+{
+  "deployment_id": "e69cf2b5351848b3811a60b2d8c91bea",
+  "pages": [
+    {
+      "path": "/guides/without-sweeteners/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow"
+    },
+    {
+      "path": "/comparisons/protein-types/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow"
+    },
+    {
+      "path": "/reviews/warrior-blend-unflavored/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow"
+    },
+    {
+      "path": "/products/sunwarrior-warrior-blend-unflavored/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow"
+    },
+    {
+      "path": "/products/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow"
+    },
+    {
+      "path": "/authors/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow"
+    },
+    {
+      "path": "/protein/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow"
+    }
+  ],
+  "ux_js_matches_build": true,
+  "visual_qa": "Not reverified: previous CUA browser connection timeouts",
+  "checks": "Exact FAQ-visible equality, heading/title consistency, five-type filter and counts, two comparison tables, size-qualified anchors, legacy fragments and product SEO passed"
+}

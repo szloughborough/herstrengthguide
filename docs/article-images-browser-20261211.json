@@ -1,0 +1,49 @@
+{
+  "captures": [
+    {
+      "path": "/guides/creatine-basics/",
+      "width": 390,
+      "file": "guides-creatine-basics-390.png",
+      "overflow": false
+    },
+    {
+      "path": "/guides/choosing-protein/",
+      "width": 390,
+      "file": "guides-choosing-protein-390.png",
+      "overflow": false
+    },
+    {
+      "path": "/guides/without-sweeteners/",
+      "width": 390,
+      "file": "guides-without-sweeteners-390.png",
+      "overflow": false
+    },
+    {
+      "path": "/comparisons/protein-types/",
+      "width": 390,
+      "file": "comparisons-protein-types-390.png",
+      "overflow": false
+    },
+    {
+      "path": "/reviews/warrior-blend-unflavored/",
+      "width": 390,
+      "file": "reviews-warrior-blend-unflavored-390.png",
+      "overflow": false
+    },
+    {
+      "path": "/training/",
+      "width": 390,
+      "file": "training-390.png",
+      "overflow": false
+    }
+  ],
+  "interactions": [
+    "Dosage navigation fragment works",
+    "Equal-protein cost calculator retained",
+    "Ingredient checker retained",
+    "Five-profile comparison filter retained",
+    "Mobile menu opens and closes with Escape",
+    "Training log remains downloadable"
+  ],
+  "errors": []
+}

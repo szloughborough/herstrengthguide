@@ -1,0 +1,351 @@
+[
+  {
+    "url": "/",
+    "description": "Strength training and supplement guides for women over 40. Compare protein and creatine, explore beginner resources and check exact product information.",
+    "schema": [
+      "WebPage",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/guides/",
+    "description": "Browse beginner strength-training, protein and creatine guides for women over 40. Find preparation checklists, label comparisons and practical decision tools.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/guides/choosing-protein/",
+    "description": "Choosing protein powder for women over 40? Use our 3-step decision map to find your protein gap, match dietary needs and compare true cost per 25g. Start here.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/guides/without-sweeteners/",
+    "description": "Want protein powder without stevia? Check ingredient names, compare unsweetened and unflavored labels, and use our ingredient checker on the exact package.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/guides/creatine-basics/",
+    "description": "Choosing creatine after 50? Compare two unflavored monohydrate powders, labeled amounts, package differences and menopause research, with guidance for women 40+.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/protein/",
+    "description": "Explore protein powder sources and product guides for women over 40. Compare dietary preferences, sweeteners and packages before choosing a powder.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/creatine/",
+    "description": "Browse creatine product profiles and compare exact formulas and packages. Read our guide to choosing creatine for women over 50, including women starting after 40.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/our-approach/",
+    "description": "How Her Strength Guide researches supplements: exact-package checks, original sources, evidence limitations, affiliate links and updates for women over 40.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/disclosure/",
+    "description": "Read how affiliate links support Her Strength Guide, how commercial relationships are disclosed and why product suitability comes before commission comparisons.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/privacy/",
+    "description": "Learn about Google Analytics 4, Microsoft Clarity, cookies and external links on Her Strength Guide, including the current site features and privacy limitations.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/training/",
+    "description": "Start strength training after 40 with a first-session checklist, public-health guidance, trainer questions and a free downloadable workout log. No account needed.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/reviews/",
+    "description": "Explore published-information product assessments for women over 40. Check exact versions, ingredient sources and limitations before comparing supplements.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/authors/",
+    "description": "Understand who publishes Her Strength Guide, the limits of its desk research and how to inspect sources, editorial methods and documented content revisions.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/start-here/",
+    "description": "Find a reading path for strength training, protein and creatine after 40. Three questions about your goals and dietary preferences, with no account required.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/contact/",
+    "description": "Prepare a correction or question for Her Strength Guide: identify the page, exact statement and original source. Public contact-channel availability is explained.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/comparisons/protein-types/",
+    "description": "Compare five protein sources \u2014 whey concentrate, whey isolate, casein, egg and plant \u2014 by label facts, not taste tests.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/reviews/warrior-blend-unflavored/",
+    "description": "A published-label review of Sunwarrior Warrior Blend Unflavored 750g. Examine the reference package, nutrition limitations and differences from the 375g version.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/legion-whey-concentrate-vanilla/",
+    "description": "Explore Legion Whey Protein Concentrate in french vanilla \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/sunwarrior-creatine-unflavored/",
+    "description": "Explore Sunwarrior Creatine Monohydrate in unflavored \u00b7 60 servings. Compare its format, who it may suit, label limitations and alternatives before buying.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/sunwarrior-warrior-blend-unflavored/",
+    "description": "Explore Sunwarrior Warrior Blend Unflavored 375g (15 servings): compare the label, dietary fit and limitations, and distinguish it from the 750g package.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/legion-whey-isolate-unflavored/",
+    "description": "Explore Legion Whey+ Protein Isolate in unflavored \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/legion-creatine-unflavored/",
+    "description": "Explore Legion Creatine Monohydrate in unflavored \u00b7 60 servings. Compare its format, who it may suit, label limitations and alternatives before buying.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/legion-casein-french-vanilla/",
+    "description": "Explore Legion Casein+ in french vanilla. Compare its format, who it may suit, label limitations and alternatives before buying. Read the version notes.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/natural-factors-whey-unflavored/",
+    "description": "Explore Natural Factors Whey Factors in unflavored \u00b7 2 lb. Compare its format, who it may suit, label limitations and alternatives before buying.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/legion-egg-protein-french-vanilla/",
+    "description": "Explore Legion Egg+ in french vanilla \u00b7 20 servings. Compare its format, who it may suit, label limitations and alternatives before buying. Read the version notes.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/naturelo-plant-protein-vanilla/",
+    "description": "Explore NATURELO Plant Protein in vanilla \u00b7 20 servings. Compare its format, who it may suit, label limitations and alternatives before buying.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/sunwarrior-clear-protein-lemon/",
+    "description": "Explore Sunwarrior Clear Protein in lemon ice \u00b7 15 servings. Compare its format, who it may suit, label limitations and alternatives before buying.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/sunwarrior-classic-plus-chocolate/",
+    "description": "Explore Sunwarrior Classic Plus in chocolate \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite",
+      "Article",
+      "FAQPage"
+    ],
+    "lastmod": "2026-11-30"
+  },
+  {
+    "url": "/products/",
+    "description": "Compare protein and creatine product guides for women starting strength training after 40. Explore sources, flavors, dietary fit and label limitations.",
+    "schema": [
+      "WebPage",
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "lastmod": "2026-11-30"
+  }
+]

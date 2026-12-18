@@ -1,0 +1,8 @@
+from pathlib import Path
+import json,base64,mimetypes
+root=Path(__file__).parent;out=root/'dist';assets={}
+for f in sorted(out.rglob('*')):
+ if f.is_file():assets['/'+f.relative_to(out).as_posix()]={'type':mimetypes.guess_type(f.name)[0] or 'application/octet-stream','data':base64.b64encode(f.read_bytes()).decode()}
+handler=""";export default {async fetch(request){const u=new URL(request.url);const live=['herstrengthguide.com','www.herstrengthguide.com'].includes(u.hostname);if(live){u.protocol='https:';u.hostname='herstrengthguide.com'}if(u.pathname.endsWith('/index.html')&&assets[u.pathname])u.pathname=u.pathname.slice(0,-10);if(!u.pathname.endsWith('/')&&assets[u.pathname+'/index.html'])u.pathname+='/';if(u.href!==request.url)return Response.redirect(u.href,301);let key=u.pathname;if(key.endsWith('/'))key+='index.html';const production=['herstrengthguide.com','www.herstrengthguide.com'].includes(u.hostname);if(!production&&u.pathname==='/robots.txt')return new Response('User-agent: *\\nDisallow: /\\n',{headers:{'Content-Type':'text/plain; charset=utf-8','X-Robots-Tag':production?'index, follow':'noindex, nofollow'}});const file=assets[key];if(!file)return new Response('Not found',{status:404});const bytes=Uint8Array.from(atob(file.data),c=>c.charCodeAt(0));return new Response(request.method==='HEAD'?null:bytes,{headers:{'Content-Type':file.type+(file.type.startsWith('text/')?'; charset=utf-8':''),'X-Content-Type-Options':'nosniff','Cache-Control':'public, max-age=300','X-Robots-Tag':production?'index, follow':'noindex, nofollow'}})}};"""
+code='const assets='+json.dumps(assets,separators=(',',':'))+handler
+(root/'worker.mjs').write_text(code,encoding='utf-8');print(json.dumps({'files':len(assets),'worker_bytes':len(code)}))

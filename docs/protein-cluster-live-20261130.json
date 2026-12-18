@@ -1,0 +1,40 @@
+{
+  "deployment_id": "d4258dd90e0f4789947a4ac95dc8bc92",
+  "pages": [
+    {
+      "url": "https://herstrengthguide.com/guides/choosing-protein/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow",
+      "title": "Protein Powder for Women Over 40: Choose Without Guesswork",
+      "tracking": true
+    },
+    {
+      "url": "https://herstrengthguide.com/guides/without-sweeteners/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow",
+      "title": "Protein Powder Without Stevia: How to Check Labels",
+      "tracking": true
+    },
+    {
+      "url": "https://herstrengthguide.com/comparisons/protein-types/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow",
+      "title": "Whey vs Plant, Casein &amp; Egg Protein: Compare Types",
+      "tracking": true
+    },
+    {
+      "url": "https://herstrengthguide.com/reviews/warrior-blend-unflavored/",
+      "status": 200,
+      "matches_build": true,
+      "index": "index, follow",
+      "title": "Sunwarrior Warrior Blend Unflavored 750g Label Review",
+      "tracking": true
+    }
+  ],
+  "sitemap_matches_build": true,
+  "visual_qa": "Current desktop/mobile screenshots not verified; browser connection unavailable",
+  "functional_checks": "Filter callbacks in DOM stubs; pure cost/sweetener functions; not real browser interactions"
+}

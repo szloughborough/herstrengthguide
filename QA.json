@@ -1,0 +1,14 @@
+{
+  "pages": 13,
+  "errors": [],
+  "brand": "Her Strength Guide",
+  "desktop_width": 1280,
+  "mobile_width": 390,
+  "mobile_document_width": 375,
+  "status": "local preview, no public deployment",
+  "limitations": [
+    "logo is original monogram rather than reference silhouette",
+    "no verified purchase CTA or recommendation winners",
+    "no credentialed author claimed"
+  ]
+}

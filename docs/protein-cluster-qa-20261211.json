@@ -1,0 +1,61 @@
+{
+  "pages": [
+    {
+      "url": "/guides/choosing-protein/",
+      "article_words": 2251,
+      "toc_links": 11,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList",
+        "Organization",
+        "WebSite",
+        "Article"
+      ]
+    },
+    {
+      "url": "/guides/without-sweeteners/",
+      "article_words": 1066,
+      "toc_links": 9,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList",
+        "Organization",
+        "WebSite",
+        "Article",
+        "FAQPage"
+      ]
+    },
+    {
+      "url": "/comparisons/protein-types/",
+      "article_words": 1094,
+      "toc_links": 8,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList",
+        "Organization",
+        "WebSite",
+        "Article",
+        "FAQPage"
+      ]
+    },
+    {
+      "url": "/reviews/warrior-blend-unflavored/",
+      "article_words": 1025,
+      "toc_links": 12,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList",
+        "Organization",
+        "WebSite",
+        "Article",
+        "FAQPage"
+      ]
+    }
+  ],
+  "errors": [],
+  "browser_visual_qa": {
+    "report": "F:\\ai \u9879\u76ee\\Simon\u8054\u76df\u5efa\u7ad9\\website\\docs\\content-gap-browser-20261211.json",
+    "completed": true
+  },
+  "faq": "Two visible sweetener Q&As marked in a separate FAQPage block per explicit change set; no Google rich-result claim"
+}

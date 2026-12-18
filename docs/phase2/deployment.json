@@ -1,0 +1,296 @@
+{
+  "deployment": "58f7ea416a8f4c0bbee221156844121e",
+  "commit": "c664935",
+  "results": [
+    {
+      "path": "/design-phase2.css",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/design-phase2.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/design-products.json",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/gap-tools.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/style.css",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/ux.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/training/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/start-here/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/reviews/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/reviews/warrior-blend-unflavored/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/protein/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/sunwarrior-warrior-blend-unflavored/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/sunwarrior-creatine-unflavored/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/sunwarrior-clear-protein-lemon/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/sunwarrior-classic-plus-chocolate/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/naturelo-plant-protein-vanilla/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/natural-factors-whey-unflavored/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/legion-whey-isolate-unflavored/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/legion-whey-concentrate-vanilla/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/legion-egg-protein-french-vanilla/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/legion-creatine-unflavored/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/products/legion-casein-french-vanilla/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/privacy/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/our-approach/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/guides/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/guides/without-sweeteners/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/guides/creatine-basics/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/guides/choosing-protein/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/downloads/beginner-strength-log.csv",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/disclosure/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/creatine/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/contact/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/comparisons/protein-types/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/authors/",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/B005P0JMH2.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/B07176RL5T.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/B07HHJ1CHX.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/B09K29LFJV.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/B09MR5D5YS.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/B0D64HBCQF.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/B0F7J5CC4X.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/B0F978DLDW.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/B0GV1M27QX.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/B0HNMPQ22V.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/creatine-evidence.svg",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/icon.svg",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/logo-horizontal.svg",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/logo-reversed.svg",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/protein-choice.svg",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/share-default.jpg",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/strength-training.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/sweetener-labels.svg",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/training-session.webp",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/assets/training-support.webp",
+      "status": 200,
+      "matches": true
+    }
+  ]
+}

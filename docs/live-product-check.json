@@ -1,0 +1,14 @@
+[
+  {
+    "path": "/products/",
+    "error": "ConnectTimeout"
+  },
+  {
+    "path": "/products/legion-creatine-unflavored/",
+    "error": "ConnectTimeout"
+  },
+  {
+    "path": "/assets/B0D64HBCQF.webp",
+    "error": "ConnectTimeout"
+  }
+]

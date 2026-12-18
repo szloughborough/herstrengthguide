@@ -1,0 +1,67 @@
+{
+  "/guides/choosing-protein/": {
+    "asset": "/assets/protein-buying-guide.svg",
+    "alt": "Protein-powder decision diagram: food gap, dietary requirements and exact-version cost.",
+    "caption": "Original editorial decision diagram; not a dietary prescription.",
+    "rights": "Original project-authored diagram",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "photograph": false,
+    "card_image": "/assets/blog-protein.webp",
+    "card_provenance": "AI-generated fictional editorial scene; not a real customer, reviewer or product test"
+  },
+  "/guides/creatine-basics/": {
+    "asset": "/assets/creatine-guide.svg",
+    "alt": "Creatine guide diagram separating training evidence, daily-amount questions and product identity.",
+    "caption": "Original guide illustration. Research protocols and personal advice are different; see the cited evidence below.",
+    "rights": "Original project-authored diagram",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "photograph": false,
+    "card_image": "/assets/blog-creatine.webp",
+    "card_provenance": "AI-generated fictional editorial scene; not a real customer, reviewer or product test"
+  },
+  "/guides/without-sweeteners/": {
+    "asset": "/assets/sweetener-guide.svg",
+    "alt": "Sweetener-label diagram distinguishing artificial sweeteners, stevia or monk fruit, and no sweetening ingredients.",
+    "caption": "Original label-reading diagram; ingredient preferences do not establish health superiority.",
+    "rights": "Original project-authored diagram",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "photograph": false,
+    "card_image": "/assets/blog-sweeteners.webp",
+    "card_provenance": "AI-generated fictional editorial scene; not a real customer, reviewer or product test"
+  },
+  "/comparisons/protein-types/": {
+    "asset": "/assets/protein-types-guide.svg",
+    "alt": "Protein label taxonomy: source, processing method and finished product style are independent dimensions.",
+    "caption": "Original taxonomy diagram. Source and processing names do not replace the exact allergen statement.",
+    "rights": "Original project-authored diagram",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "photograph": false,
+    "card_image": "/assets/blog-types.webp",
+    "card_provenance": "AI-generated fictional editorial scene; not a real customer, reviewer or product test"
+  },
+  "/reviews/warrior-blend-unflavored/": {
+    "asset": "/assets/warrior-version-guide.svg",
+    "alt": "Warrior Blend version diagram distinguishing the 375g profile, 750g label reference and other formulas.",
+    "caption": "Original version map, not a product photograph. This review concerns the 750g reference only.",
+    "rights": "Original project-authored diagram",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "photograph": false,
+    "card_image": "/assets/blog-warrior.webp",
+    "card_provenance": "AI-generated fictional editorial scene; not a real customer, reviewer or product test"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "sources": [
+    {
+      "url": "https://choice.wetestyoutrust.com/",
+      "status": 200,
+      "final_url": "https://choice.wetestyoutrust.com/",
+      "classification": "reachable",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://legionathletics.com/products/supplements/casein-protein-powder/",
+      "status": 403,
+      "final_url": "https://legionathletics.com/products/supplements/casein-protein-powder/",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": "challenge"
+    },
+    {
+      "url": "https://legionathletics.com/products/supplements/egg-white-protein-powder/",
+      "status": 403,
+      "final_url": "https://legionathletics.com/products/supplements/egg-white-protein-powder/",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": "challenge"
+    },
+    {
+      "url": "https://legionathletics.com/products/supplements/micronized-creatine-monohydrate/",
+      "status": 403,
+      "final_url": "https://legionathletics.com/products/supplements/micronized-creatine-monohydrate/",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": "challenge"
+    },
+    {
+      "url": "https://legionathletics.com/products/supplements/whey-protein-concentrate/",
+      "status": 403,
+      "final_url": "https://legionathletics.com/products/supplements/whey-protein-concentrate/",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": "challenge"
+    },
+    {
+      "url": "https://legionathletics.com/products/supplements/whey-protein-powder/",
+      "status": 403,
+      "final_url": "https://legionathletics.com/products/supplements/whey-protein-powder/",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": "challenge"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12970-017-0177-8",
+      "status": 200,
+      "final_url": "https://link.springer.com/article/10.1186/s12970-017-0177-8",
+      "classification": "reachable",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://naturalfactors.com/collections/category-proteins-whey/products/whey-protein-unflavored",
+      "status": 429,
+      "final_url": "https://naturalfactors.com/collections/category-proteins-whey/products/whey-protein-unflavored",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://naturelo.com/products/organic-plant-protein-powder",
+      "status": 429,
+      "final_url": "https://naturelo.com/products/organic-plant-protein-powder",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/",
+      "status": 403,
+      "final_url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": "challenge"
+    },
+    {
+      "url": "https://ods.od.nih.gov/factsheets/ExerciseandAthleticPerformance-HealthProfessional/",
+      "status": 403,
+      "final_url": "https://ods.od.nih.gov/factsheets/ExerciseandAthleticPerformance-HealthProfessional/",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": "challenge"
+    },
+    {
+      "url": "https://policies.google.com/privacy",
+      "classification": "unverified_network_error",
+      "error": "HTTPSConnectionPool(host='policies.google.com', port=443): Max retries exceeded with url: /privacy (Caused by ConnectTimeoutError(<HTTPSConnection(host='policies.google.com', port=443) at 0x15d58a22210>, 'Connection to policies.google.com timed out. (connect timeout=12)'))"
+    },
+    {
+      "url": "https://privacy.microsoft.com/privacystatement",
+      "status": 200,
+      "final_url": "https://www.microsoft.com/zh-cn/privacy/privacystatement",
+      "classification": "reachable",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28642676/",
+      "status": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/28642676/",
+      "classification": "nonstandard_203_response_requires_review",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37144634/",
+      "status": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/37144634/",
+      "classification": "nonstandard_203_response_requires_review",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://sunwarrior.com/products/active-creatine",
+      "status": 403,
+      "final_url": "https://sunwarrior.com/products/active-creatine",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://sunwarrior.com/products/classic-plus-protein-chocolate",
+      "status": 403,
+      "final_url": "https://sunwarrior.com/products/classic-plus-protein-chocolate",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://sunwarrior.com/products/clear-protein-lemon-ice",
+      "status": 403,
+      "final_url": "https://sunwarrior.com/products/clear-protein-lemon-ice",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://sunwarrior.com/products/warrior-blend-organic-unflavored",
+      "status": 403,
+      "final_url": "https://sunwarrior.com/products/warrior-blend-organic-unflavored",
+      "classification": "access_limited_not_proven_broken",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://sunwarriorsupport.zendesk.com/hc/en-us/articles/36685649171476-Sweeteners-Unflavored-Products",
+      "status": 200,
+      "final_url": "https://sunwarriorsupport.zendesk.com/hc/en-us/articles/36685649171476-Sweeteners-Unflavored-Products",
+      "classification": "reachable",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://www.fda.gov/consumers/consumer-updates/have-food-allergies-read-label",
+      "status": 404,
+      "final_url": "https://www.fda.gov/apology_objects/abuse-detection-apology.html",
+      "classification": "access_limited_abuse_detection_not_proven_broken",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://www.fda.gov/food/food-additives-petitions/high-intensity-sweeteners",
+      "status": 404,
+      "final_url": "https://www.fda.gov/apology_objects/abuse-detection-apology.html",
+      "classification": "access_limited_abuse_detection_not_proven_broken",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://www.nsfsport.com/certified-products/",
+      "status": 200,
+      "final_url": "https://www.nsfsport.com/certified-products/",
+      "classification": "reachable",
+      "cf_mitigated": null
+    },
+    {
+      "url": "https://www.vitacost.com/products/sunwarrior-warrior-blend-protein-unflavored-1-65-lbs-750-g-76184",
+      "status": 200,
+      "final_url": "https://www.vitacost.com/products/sunwarrior-warrior-blend-protein-unflavored-1-65-lbs-750-g-76184",
+      "classification": "reachable",
+      "cf_mitigated": null
+    }
+  ],
+  "assets": [
+    {
+      "path": "/gap-tools.js",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/style.css",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/ux.js",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/B005P0JMH2.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/B07176RL5T.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/B07HHJ1CHX.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/B09K29LFJV.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/B09MR5D5YS.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/B0D64HBCQF.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/B0F7J5CC4X.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/B0F978DLDW.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/B0GV1M27QX.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/B0HNMPQ22V.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/creatine-evidence.svg",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/icon.svg",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/logo-horizontal.svg",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/logo-reversed.svg",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/protein-choice.svg",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/share-default.jpg",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/strength-training.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/sweetener-labels.svg",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/training-session.webp",
+      "status": 200,
+      "matches_build": true
+    },
+    {
+      "path": "/assets/training-support.webp",
+      "status": 200,
+      "matches_build": true
+    }
+  ],
+  "source_status_counts": {
+    "200": 6,
+    "203": 2,
+    "403": 11,
+    "404": 2,
+    "429": 2
+  },
+  "asset_errors": [],
+  "network_errors": 1
+}

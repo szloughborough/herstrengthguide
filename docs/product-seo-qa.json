@@ -1,0 +1,120 @@
+{
+  "products_checked": 11,
+  "unique_titles": 11,
+  "unique_descriptions": 11,
+  "errors": [],
+  "pages": [
+    {
+      "url": "/products/legion-creatine-unflavored/",
+      "title_length": 54,
+      "description_length": 151,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/products/legion-casein-french-vanilla/",
+      "title_length": 57,
+      "description_length": 152,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/products/natural-factors-whey-unflavored/",
+      "title_length": 67,
+      "description_length": 145,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/products/legion-egg-protein-french-vanilla/",
+      "title_length": 54,
+      "description_length": 163,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/products/naturelo-plant-protein-vanilla/",
+      "title_length": 58,
+      "description_length": 143,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/products/sunwarrior-clear-protein-lemon/",
+      "title_length": 62,
+      "description_length": 147,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/products/sunwarrior-classic-plus-chocolate/",
+      "title_length": 61,
+      "description_length": 146,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/products/sunwarrior-creatine-unflavored/",
+      "title_length": 58,
+      "description_length": 155,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/products/legion-whey-concentrate-vanilla/",
+      "title_length": 66,
+      "description_length": 159,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/products/sunwarrior-warrior-blend-unflavored/",
+      "title_length": 68,
+      "description_length": 153,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/products/legion-whey-isolate-unflavored/",
+      "title_length": 51,
+      "description_length": 152,
+      "related_products": 3,
+      "schema": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    }
+  ],
+  "indexing": "Production HTML allows indexing with self-referencing canonical; preview host is blocked by Worker headers.",
+  "rich_results": "No Product/Offer/Review eligibility claimed; Rich Results Test and GSC URL Inspection not run."
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "path": "/guides/creatine-basics/",
+    "status": 200,
+    "title": [
+      "Creatine for Women Over 50: Evidence &amp; Product Comparison"
+    ],
+    "index": "index, follow",
+    "guide_link": true
+  },
+  {
+    "path": "/",
+    "status": 200,
+    "title": [
+      "Her Strength Guide | Strength &amp; Supplements for Women 40+"
+    ],
+    "index": "index, follow",
+    "guide_link": true
+  },
+  {
+    "path": "/creatine/",
+    "status": 200,
+    "title": [
+      "Creatine Product Guides | Her Strength Guide"
+    ],
+    "index": "index, follow",
+    "guide_link": true
+  },
+  {
+    "path": "/protein/",
+    "status": 200,
+    "title": [
+      "Protein Powder Types &amp; Product Guides | Her Strength Guide"
+    ],
+    "index": "index, follow",
+    "guide_link": false
+  },
+  {
+    "path": "/training/",
+    "status": 200,
+    "title": [
+      "Beginner Strength Training for Women Over 40 | Her Strength Guide"
+    ],
+    "index": "index, follow",
+    "guide_link": true
+  }
+]

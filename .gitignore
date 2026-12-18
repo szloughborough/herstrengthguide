@@ -1,0 +1,7 @@
+__pycache__/
+*.zip
+.env
+*.env
+node_modules/
+
+.design-baseline/

@@ -1,0 +1,36 @@
+{
+  "live": [
+    {
+      "url": "/guides/choosing-protein/",
+      "status": 200,
+      "visual_present": true,
+      "index": "index, follow"
+    },
+    {
+      "url": "/guides/creatine-basics/",
+      "status": 200,
+      "visual_present": true,
+      "index": "index, follow"
+    },
+    {
+      "url": "/guides/without-sweeteners/",
+      "status": 200,
+      "visual_present": true,
+      "index": "index, follow"
+    },
+    {
+      "url": "/guides/",
+      "status": 200,
+      "visual_present": true,
+      "index": "index, follow"
+    },
+    {
+      "url": "/assets/creatine-evidence.svg",
+      "status": 200,
+      "visual_present": true,
+      "index": "index, follow"
+    }
+  ],
+  "browser": "Desktop decision map inspected; 390px table/card and guide index checked; no horizontal overflow; matching SVG assets loaded.",
+  "semantics": "HTML decision maps and original table content remain crawlable; no outcome effect-size bars or invented imagery."
+}

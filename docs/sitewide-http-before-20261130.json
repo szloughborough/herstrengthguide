@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://herstrengthguide.com/index.html",
+    "status": 200,
+    "location": null,
+    "robots": "index, follow"
+  },
+  {
+    "url": "https://herstrengthguide.com/guides/choosing-protein/index.html",
+    "status": 200,
+    "location": null,
+    "robots": "index, follow"
+  },
+  {
+    "url": "https://herstrengthguide.com/protein",
+    "status": 301,
+    "location": "https://herstrengthguide.com/protein/",
+    "robots": null
+  },
+  {
+    "url": "https://herstrengthguide.com/not-a-real-page/",
+    "status": 404,
+    "location": null,
+    "robots": null
+  },
+  {
+    "url": "http://herstrengthguide.com/protein/?audit=1",
+    "status": 301,
+    "location": "https://herstrengthguide.com/protein/?audit=1",
+    "robots": null
+  },
+  {
+    "url": "https://www.herstrengthguide.com/protein/?audit=1",
+    "error": "HTTPSConnectionPool(host='www.herstrengthguide.com', port=443): Max retries exceeded with url: /protein/?audit=1 (Caused by NameResolutionError(\"HTTPSConnection(host='www.herstrengthguide.com', port=443): Failed to resolve 'www.herstrengthguide.com' ([Errno 11001] getaddrinfo failed)\"))"
+  },
+  {
+    "url": "https://her-strength-guide.szloughborough.workers.dev/",
+    "error": "HTTPSConnectionPool(host='her-strength-guide.szloughborough.workers.dev', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='her-strength-guide.szloughborough.workers.dev', port=443) at 0x2714ef511d0>, 'Connection to her-strength-guide.szloughborough.workers.dev timed out. (connect timeout=20)'))"
+  },
+  {
+    "url": "https://her-strength-guide.szloughborough.workers.dev/robots.txt",
+    "error": "HTTPSConnectionPool(host='her-strength-guide.szloughborough.workers.dev', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='her-strength-guide.szloughborough.workers.dev', port=443) at 0x2714ef52850>, 'Connection to her-strength-guide.szloughborough.workers.dev timed out. (connect timeout=20)'))"
+  }
+]

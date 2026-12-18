@@ -1,0 +1,37 @@
+[
+  {
+    "path": "/guides/choosing-protein/",
+    "desktop_svg": true,
+    "mobile_svg": true,
+    "sharing_png": true,
+    "alt_and_caption": true
+  },
+  {
+    "path": "/guides/creatine-basics/",
+    "desktop_svg": true,
+    "mobile_svg": true,
+    "sharing_png": true,
+    "alt_and_caption": true
+  },
+  {
+    "path": "/guides/without-sweeteners/",
+    "desktop_svg": true,
+    "mobile_svg": true,
+    "sharing_png": true,
+    "alt_and_caption": true
+  },
+  {
+    "path": "/comparisons/protein-types/",
+    "desktop_svg": true,
+    "mobile_svg": true,
+    "sharing_png": true,
+    "alt_and_caption": true
+  },
+  {
+    "path": "/reviews/warrior-blend-unflavored/",
+    "desktop_svg": true,
+    "mobile_svg": true,
+    "sharing_png": true,
+    "alt_and_caption": true
+  }
+]

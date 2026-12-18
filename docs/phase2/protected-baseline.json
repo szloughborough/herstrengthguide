@@ -1,0 +1,483 @@
+{
+  "/": {
+    "title": [
+      "Her Strength Guide | Strength &amp; Supplements for Women 40+"
+    ],
+    "description": [
+      "Strength training and supplement guides for women over 40. Compare protein and creatine, explore beginner resources and check exact product information."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/#webpage\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide | Strength & Supplements for Women 40+\", \"description\": \"Strength training and supplement guides for women over 40. Compare protein and creatine, explore beginner resources and check exact product information.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "aacab2aabbf183ff9bb1f2ce43e927244d250ddb48880ef9dbd65e3f1a112e93"
+  },
+  "/authors/": {
+    "title": [
+      "Authorship &amp; Publishing Responsibility | Her Strength Guide"
+    ],
+    "description": [
+      "Understand who publishes Her Strength Guide, the limits of its desk research and how to inspect sources, editorial methods and documented content revisions."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/authors/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/authors/#webpage\", \"url\": \"https://herstrengthguide.com/authors/\", \"name\": \"Authorship & Publishing Responsibility | Her Strength Guide\", \"description\": \"Understand who publishes Her Strength Guide, the limits of its desk research and how to inspect sources, editorial methods and documented content revisions.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/authors/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/authors/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Authorship & Publishing Responsibility\", \"item\": \"https://herstrengthguide.com/authors/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "730111761cad1cd75d17f4c00ab8722be0d38c54668a16ba32b0a2400173fe6a"
+  },
+  "/contact/": {
+    "title": [
+      "Editorial Questions &amp; Corrections | Her Strength Guide"
+    ],
+    "description": [
+      "Prepare a correction or question for Her Strength Guide: identify the page, exact statement and original source. Public contact-channel availability is explained."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/contact/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/contact/#webpage\", \"url\": \"https://herstrengthguide.com/contact/\", \"name\": \"Editorial Questions & Corrections | Her Strength Guide\", \"description\": \"Prepare a correction or question for Her Strength Guide: identify the page, exact statement and original source. Public contact-channel availability is explained.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/contact/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/contact/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Editorial Questions & Corrections\", \"item\": \"https://herstrengthguide.com/contact/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "96364a6c7b8c4ddb7c33cafba9ca2abdcf088f3835a49e53735026bd46d6ad4b"
+  },
+  "/creatine/": {
+    "title": [
+      "Creatine Product Guides for Women 40+ | Her Strength Guide"
+    ],
+    "description": [
+      "Browse creatine product profiles and compare exact formulas and packages. Read our guide to choosing creatine for women over 50, including women starting after 40."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/creatine/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/creatine/#webpage\", \"url\": \"https://herstrengthguide.com/creatine/\", \"name\": \"Creatine Product Guides for Women 40+ | Her Strength Guide\", \"description\": \"Browse creatine product profiles and compare exact formulas and packages. Read our guide to choosing creatine for women over 50, including women starting after 40.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/creatine/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/creatine/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Creatine Product Guides for Women 40+\", \"item\": \"https://herstrengthguide.com/creatine/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "965766dd240e36150fb2002845235d488470e3989108bf5d89fe534974011a36"
+  },
+  "/disclosure/": {
+    "title": [
+      "Affiliate disclosure | Her Strength Guide"
+    ],
+    "description": [
+      "Read how affiliate links support Her Strength Guide, how commercial relationships are disclosed and why product suitability comes before commission comparisons."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/disclosure/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/disclosure/#webpage\", \"url\": \"https://herstrengthguide.com/disclosure/\", \"name\": \"Affiliate disclosure | Her Strength Guide\", \"description\": \"Read how affiliate links support Her Strength Guide, how commercial relationships are disclosed and why product suitability comes before commission comparisons.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/disclosure/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/disclosure/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Affiliate disclosure\", \"item\": \"https://herstrengthguide.com/disclosure/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "6c8233d83fd8946717af1873aa93bca9b46c67e9d124232e6c094ed82e16face"
+  },
+  "/guides/": {
+    "title": [
+      "Strength &amp; Supplement Guides | Her Strength Guide"
+    ],
+    "description": [
+      "Browse beginner strength-training, protein and creatine guides for women over 40. Find preparation checklists, label comparisons and practical decision tools."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/guides/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/guides/#webpage\", \"url\": \"https://herstrengthguide.com/guides/\", \"name\": \"Strength & Supplement Guides | Her Strength Guide\", \"description\": \"Browse beginner strength-training, protein and creatine guides for women over 40. Find preparation checklists, label comparisons and practical decision tools.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/guides/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/guides/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Strength & Supplement Guides\", \"item\": \"https://herstrengthguide.com/guides/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "16f04fe404b1c04b357621b27312b38ffc24d8dcbabc80b704fc0c0ca64463a1"
+  },
+  "/our-approach/": {
+    "title": [
+      "Our editorial approach | Her Strength Guide"
+    ],
+    "description": [
+      "How Her Strength Guide researches supplements: exact-package checks, original sources, evidence limitations, affiliate links and updates for women over 40."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/our-approach/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/our-approach/#webpage\", \"url\": \"https://herstrengthguide.com/our-approach/\", \"name\": \"Our editorial approach | Her Strength Guide\", \"description\": \"How Her Strength Guide researches supplements: exact-package checks, original sources, evidence limitations, affiliate links and updates for women over 40.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/our-approach/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/our-approach/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Our editorial approach\", \"item\": \"https://herstrengthguide.com/our-approach/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "e95310bc817319e8f5000b2723c93dabfad2d34f572ff8fa44168260e4fe9cf2"
+  },
+  "/privacy/": {
+    "title": [
+      "Privacy | Her Strength Guide"
+    ],
+    "description": [
+      "Learn about Google Analytics 4, Microsoft Clarity, cookies and external links on Her Strength Guide, including the current site features and privacy limitations."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/privacy/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/privacy/#webpage\", \"url\": \"https://herstrengthguide.com/privacy/\", \"name\": \"Privacy | Her Strength Guide\", \"description\": \"Learn about Google Analytics 4, Microsoft Clarity, cookies and external links on Her Strength Guide, including the current site features and privacy limitations.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/privacy/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/privacy/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Privacy\", \"item\": \"https://herstrengthguide.com/privacy/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "516e9e33d4f7f3407e307242c1db5b4ae1e612400750b5a96e6ac9a13ecccf43"
+  },
+  "/products/": {
+    "title": [
+      "Protein &amp; Creatine Product Library | Her Strength Guide"
+    ],
+    "description": [
+      "Compare protein and creatine product guides for women starting strength training after 40. Explore sources, flavors, dietary fit and label limitations."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/#webpage\", \"url\": \"https://herstrengthguide.com/products/\", \"name\": \"Protein & Creatine Product Library | Her Strength Guide\", \"description\": \"Compare protein and creatine product guides for women starting strength training after 40. Explore sources, flavors, dietary fit and label limitations.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Protein & Creatine Product Library\", \"item\": \"https://herstrengthguide.com/products/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "01617fa3a0dbea68b1d11322db01cf4c9c07430e747e26857d273fb6ae1e7505"
+  },
+  "/protein/": {
+    "title": [
+      "Protein Powder Guides for Women Over 40 | Her Strength Guide"
+    ],
+    "description": [
+      "Explore protein powder sources and product guides for women over 40. Compare dietary preferences, sweeteners and packages before choosing a powder."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/protein/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/protein/#webpage\", \"url\": \"https://herstrengthguide.com/protein/\", \"name\": \"Protein Powder Guides for Women Over 40 | Her Strength Guide\", \"description\": \"Explore protein powder sources and product guides for women over 40. Compare dietary preferences, sweeteners and packages before choosing a powder.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/protein/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/protein/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Protein Powder Guides for Women Over 40\", \"item\": \"https://herstrengthguide.com/protein/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "d394141e613e69313ba1537c8022b0257c22a456fd6a059bd40e3ac75c2315b0"
+  },
+  "/reviews/": {
+    "title": [
+      "Supplement Label Reviews | Her Strength Guide"
+    ],
+    "description": [
+      "Explore published-information product assessments for women over 40. Check exact versions, ingredient sources and limitations before comparing supplements."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/reviews/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/reviews/#webpage\", \"url\": \"https://herstrengthguide.com/reviews/\", \"name\": \"Supplement Label Reviews | Her Strength Guide\", \"description\": \"Explore published-information product assessments for women over 40. Check exact versions, ingredient sources and limitations before comparing supplements.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/reviews/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/reviews/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Supplement Label Reviews\", \"item\": \"https://herstrengthguide.com/reviews/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "cb38db21520859b8ef79f1b4ce161697d47dd1181f6eda919e289f5dfaa078b3"
+  },
+  "/start-here/": {
+    "title": [
+      "Find Your Reading Path | Her Strength Guide"
+    ],
+    "description": [
+      "Find a reading path for strength training, protein and creatine after 40. Three questions about your goals and dietary preferences, with no account required."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/start-here/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/start-here/#webpage\", \"url\": \"https://herstrengthguide.com/start-here/\", \"name\": \"Find Your Reading Path | Her Strength Guide\", \"description\": \"Find a reading path for strength training, protein and creatine after 40. Three questions about your goals and dietary preferences, with no account required.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/start-here/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/start-here/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Find Your Reading Path\", \"item\": \"https://herstrengthguide.com/start-here/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "6f3b1cad84946b19c8fc1f7965a56868190c529262e11ea7732763754a880bff"
+  },
+  "/training/": {
+    "title": [
+      "Beginner Strength Training for Women Over 40 | Her Strength Guide"
+    ],
+    "description": [
+      "Start strength training after 40 with a first-session checklist, public-health guidance, trainer questions and a free downloadable workout log. No account needed."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/training/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/training/#webpage\", \"url\": \"https://herstrengthguide.com/training/\", \"name\": \"Beginner Strength Training for Women Over 40 | Her Strength Guide\", \"description\": \"Start strength training after 40 with a first-session checklist, public-health guidance, trainer questions and a free downloadable workout log. No account needed.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/training/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/training/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Beginner Strength Training for Women Over 40\", \"item\": \"https://herstrengthguide.com/training/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/training/#article\", \"headline\": \"Beginner Strength Training for Women Over 40\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/training/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"citation\": [\"https://www.cdc.gov/physical-activity-basics/guidelines/adults.html\", \"https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html\", \"https://www.niddk.nih.gov/health-information/weight-management/tips-get-active/tips-starting-physical-activity\", \"https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/health-tips-for-adults\"], \"description\": \"Start strength training after 40 with a first-session checklist, public-health guidance, trainer questions and a free downloadable workout log. No account needed.\"}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/training/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Do I need a gym to start strength training?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The CDC includes resistance bands and body-weight activities as well as lifting weights among muscle-strengthening examples. Choose a setting where you can learn an appropriate version and use the equipment available to you.\"}}, {\"@type\": \"Question\", \"name\": \"Should I buy protein powder before my first session?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Not automatically. First identify what your usual meals provide and any practical gap. A powder is one possible food-related choice; buying it does not replace learning exercise setup or getting suitable instruction.\"}}, {\"@type\": \"Question\", \"name\": \"Does doing more weight always mean it is time to progress?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A single number is not enough to decide. Keep the exercise version, setup and completed work clear in your log, and discuss the next step with the person guiding your training. This page does not generate a personal progression plan.\"}}]}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "6b63af8603a720a3af0cef384f51f82e2aee1094193e8144b4c2e463fe237a95"
+  },
+  "/reviews/warrior-blend-unflavored/": {
+    "title": [
+      "Sunwarrior Warrior Blend Unflavored 750g Label Review"
+    ],
+    "description": [
+      "A published-label review of Sunwarrior Warrior Blend Unflavored 750g. Examine the reference package, nutrition limitations and differences from the 375g version."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/reviews/warrior-blend-unflavored/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/reviews/warrior-blend-unflavored/#webpage\", \"url\": \"https://herstrengthguide.com/reviews/warrior-blend-unflavored/\", \"name\": \"Sunwarrior Warrior Blend Unflavored 750g Label Review\", \"description\": \"A published-label review of Sunwarrior Warrior Blend Unflavored 750g. Examine the reference package, nutrition limitations and differences from the 375g version.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/reviews/warrior-blend-unflavored/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/reviews/warrior-blend-unflavored/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Reviews\", \"item\": \"https://herstrengthguide.com/reviews/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Sunwarrior Warrior Blend Unflavored 750g: Label Review\", \"item\": \"https://herstrengthguide.com/reviews/warrior-blend-unflavored/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/reviews/warrior-blend-unflavored/#article\", \"headline\": \"Sunwarrior Warrior Blend Unflavored 750g: Label Review\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/reviews/warrior-blend-unflavored/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"citation\": [\"https://www.vitacost.com/products/sunwarrior-warrior-blend-protein-unflavored-1-65-lbs-750-g-76184\", \"https://sunwarriorsupport.zendesk.com/hc/en-us/articles/36685649171476-Sweeteners-Unflavored-Products\"], \"description\": \"A published-label review of Sunwarrior Warrior Blend Unflavored 750g. Examine the reference package, nutrition limitations and differences from the 375g version.\"}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/reviews/warrior-blend-unflavored/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Did Her Strength Guide taste or laboratory-test this product?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This is a published-label assessment. We do not assign taste scores, mixing scores or laboratory results.\"}}, {\"@type\": \"Question\", \"name\": \"Can I use this review for a flavored Warrior Blend?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. Flavors and related formulas need their own ingredient and nutrition checks. The product family name is not enough to establish a match.\"}}, {\"@type\": \"Question\", \"name\": \"Why is there no current price or rating here?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A current exact-offer price and an eligible rating display have not been established for this reference. We omit those fields rather than borrowing them from another package.\"}}]}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "8dfcdee29003bce02eeb6cab7bf5de863d2e48d9846e50261022c0be7cd929fc"
+  },
+  "/products/legion-casein-french-vanilla/": {
+    "title": [
+      "Legion Casein+: French Vanilla Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore Legion Casein+ in french vanilla. Compare its format, who it may suit, label limitations and alternatives before buying. Read the version notes."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/legion-casein-french-vanilla/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/legion-casein-french-vanilla/#webpage\", \"url\": \"https://herstrengthguide.com/products/legion-casein-french-vanilla/\", \"name\": \"Legion Casein+: French Vanilla Guide | Her Strength Guide\", \"description\": \"Explore Legion Casein+ in french vanilla. Compare its format, who it may suit, label limitations and alternatives before buying. Read the version notes.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/legion-casein-french-vanilla/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/B07HHJ1CHX.webp\"}, \"dateModified\": \"2026-11-30\"}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/legion-casein-french-vanilla/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Legion Casein+\", \"item\": \"https://herstrengthguide.com/products/legion-casein-french-vanilla/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/legion-casein-french-vanilla/#article\", \"headline\": \"Legion Casein+ \u2014 French Vanilla\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/legion-casein-french-vanilla/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore Legion Casein+ in french vanilla. Compare its format, who it may suit, label limitations and alternatives before buying. Read the version notes.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/legion-casein-french-vanilla/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/legion-casein-french-vanilla/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Does this purchase support Her Strength Guide?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. This page includes affiliate links. That commercial relationship does not establish that the product is right for you.\"}}]}]}"
+    ],
+    "affiliate_tags": [
+      "<a class=\"button\" target=\"_blank\" href=\"https://www.amazon.com/dp/B07HHJ1CHX?maas=maas_adg_api_582602043623724859_static_9_129&amp;ref_=aa_maas&amp;tag=maas&amp;aa_campaignid=lv_9UNbOFXcciTPepvd5I&amp;aa_adgroupid=lv_0wigL7lbVwCIIUSaSK&amp;aa_creativeid=lv_hRxMvlAdmBT0iA2fRl&amp;m=A39IU9Z2VCYGAP\" rel=\"nofollow noopener sponsored\">"
+    ],
+    "html_sha256": "85cf8abedd822c042574b49025ab648194f95b57cde06f2517bd20072f4a3fd1"
+  },
+  "/products/legion-creatine-unflavored/": {
+    "title": [
+      "Legion Creatine: Unflavored Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore Legion Creatine Monohydrate in unflavored \u00b7 60 servings. Compare its format, who it may suit, label limitations and alternatives before buying."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/legion-creatine-unflavored/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/legion-creatine-unflavored/#webpage\", \"url\": \"https://herstrengthguide.com/products/legion-creatine-unflavored/\", \"name\": \"Legion Creatine: Unflavored Guide | Her Strength Guide\", \"description\": \"Explore Legion Creatine Monohydrate in unflavored \u00b7 60 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/legion-creatine-unflavored/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/B0D64HBCQF.webp\"}, \"dateModified\": \"2026-11-30\"}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/legion-creatine-unflavored/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Legion Creatine Monohydrate\", \"item\": \"https://herstrengthguide.com/products/legion-creatine-unflavored/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/legion-creatine-unflavored/#article\", \"headline\": \"Legion Creatine Monohydrate \u2014 Unflavored\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/legion-creatine-unflavored/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore Legion Creatine Monohydrate in unflavored \u00b7 60 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/legion-creatine-unflavored/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/legion-creatine-unflavored/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Does this purchase support Her Strength Guide?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. This page includes affiliate links. That commercial relationship does not establish that the product is right for you.\"}}]}]}"
+    ],
+    "affiliate_tags": [
+      "<a class=\"button\" target=\"_blank\" href=\"https://www.amazon.com/dp/B0D64HBCQF?maas=maas_adg_api_582602043623724859_static_9_129&amp;ref_=aa_maas&amp;tag=maas&amp;aa_campaignid=lv_LHZ7hoKdWqXrE5SKLU&amp;aa_adgroupid=lv_jE33BIYCCDdZinaIIg&amp;aa_creativeid=lv_nrfXgl5cnUKtKlKdZ6&amp;m=A39IU9Z2VCYGAP\" rel=\"nofollow noopener sponsored\">"
+    ],
+    "html_sha256": "64ffc9479c6a36f877e9a513aa632404f0785cb22f81c0c0119e2bf3c7c5c4b6"
+  },
+  "/products/legion-egg-protein-french-vanilla/": {
+    "title": [
+      "Legion Egg+: French Vanilla Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore Legion Egg+ in french vanilla \u00b7 20 servings. Compare its format, who it may suit, label limitations and alternatives before buying. Read the version notes."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/legion-egg-protein-french-vanilla/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/legion-egg-protein-french-vanilla/#webpage\", \"url\": \"https://herstrengthguide.com/products/legion-egg-protein-french-vanilla/\", \"name\": \"Legion Egg+: French Vanilla Guide | Her Strength Guide\", \"description\": \"Explore Legion Egg+ in french vanilla \u00b7 20 servings. Compare its format, who it may suit, label limitations and alternatives before buying. Read the version notes.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/legion-egg-protein-french-vanilla/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/B0F978DLDW.webp\"}, \"dateModified\": \"2026-11-30\"}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/legion-egg-protein-french-vanilla/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Legion Egg+\", \"item\": \"https://herstrengthguide.com/products/legion-egg-protein-french-vanilla/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/legion-egg-protein-french-vanilla/#article\", \"headline\": \"Legion Egg+ \u2014 French Vanilla\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/legion-egg-protein-french-vanilla/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore Legion Egg+ in french vanilla \u00b7 20 servings. Compare its format, who it may suit, label limitations and alternatives before buying. Read the version notes.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/legion-egg-protein-french-vanilla/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/legion-egg-protein-french-vanilla/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Does this purchase support Her Strength Guide?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. This page includes affiliate links. That commercial relationship does not establish that the product is right for you.\"}}]}]}"
+    ],
+    "affiliate_tags": [
+      "<a class=\"button\" target=\"_blank\" href=\"https://www.amazon.com/dp/B0F978DLDW?maas=maas_adg_api_582602043623724859_static_9_129&amp;ref_=aa_maas&amp;tag=maas&amp;aa_campaignid=lv_LHZ7hoKdWqXrE5SKLU&amp;aa_adgroupid=lv_tkOpEizms5pPT0lWGe&amp;aa_creativeid=lv_LxJUj0amJsuiIsYgDr&amp;m=A39IU9Z2VCYGAP\" rel=\"nofollow noopener sponsored\">"
+    ],
+    "html_sha256": "d4a48440e8d1ce26cf0fb0e29d2110906b21ee77b0a5854632a405cc6074e3a0"
+  },
+  "/products/legion-whey-concentrate-vanilla/": {
+    "title": [
+      "Legion Whey Concentrate: French Vanilla Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore Legion Whey Protein Concentrate in french vanilla \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/legion-whey-concentrate-vanilla/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/legion-whey-concentrate-vanilla/#webpage\", \"url\": \"https://herstrengthguide.com/products/legion-whey-concentrate-vanilla/\", \"name\": \"Legion Whey Concentrate: French Vanilla Guide | Her Strength Guide\", \"description\": \"Explore Legion Whey Protein Concentrate in french vanilla \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/legion-whey-concentrate-vanilla/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/B0F7J5CC4X.webp\"}, \"dateModified\": \"2026-11-30\"}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/legion-whey-concentrate-vanilla/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Legion Whey Protein Concentrate\", \"item\": \"https://herstrengthguide.com/products/legion-whey-concentrate-vanilla/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/legion-whey-concentrate-vanilla/#article\", \"headline\": \"Legion Whey Protein Concentrate \u2014 French Vanilla\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/legion-whey-concentrate-vanilla/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore Legion Whey Protein Concentrate in french vanilla \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/legion-whey-concentrate-vanilla/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/legion-whey-concentrate-vanilla/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Why is there no Buy on Amazon button?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"We only activate purchase links when the specific product and destination have been checked. You can still use the guides to understand the relevant choices.\"}}]}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "cbfff7d6cf7daa9bdbbf74abb4fc0eec4c0b63c7464709b5d6c48521a6998e21"
+  },
+  "/products/legion-whey-isolate-unflavored/": {
+    "title": [
+      "Legion Whey+: Unflavored Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore Legion Whey+ Protein Isolate in unflavored \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/legion-whey-isolate-unflavored/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/legion-whey-isolate-unflavored/#webpage\", \"url\": \"https://herstrengthguide.com/products/legion-whey-isolate-unflavored/\", \"name\": \"Legion Whey+: Unflavored Guide | Her Strength Guide\", \"description\": \"Explore Legion Whey+ Protein Isolate in unflavored \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/legion-whey-isolate-unflavored/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"dateModified\": \"2026-11-30\", \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/share-default.jpg\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/legion-whey-isolate-unflavored/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Legion Whey+ Protein Isolate\", \"item\": \"https://herstrengthguide.com/products/legion-whey-isolate-unflavored/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/legion-whey-isolate-unflavored/#article\", \"headline\": \"Legion Whey+ Protein Isolate \u2014 Unflavored\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/legion-whey-isolate-unflavored/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore Legion Whey+ Protein Isolate in unflavored \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/legion-whey-isolate-unflavored/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/legion-whey-isolate-unflavored/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Why is there no Buy on Amazon button?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"We only activate purchase links when the specific product and destination have been checked. You can still use the guides to understand the relevant choices.\"}}]}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "bcedc12798b4905af4bbdf5c890b1d2700e5c8b3ff561c64621d56eaef97fb65"
+  },
+  "/products/natural-factors-whey-unflavored/": {
+    "title": [
+      "Natural Factors Whey Factors: Unflavored Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore Natural Factors Whey Factors in unflavored \u00b7 2 lb. Compare its format, who it may suit, label limitations and alternatives before buying."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/natural-factors-whey-unflavored/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/natural-factors-whey-unflavored/#webpage\", \"url\": \"https://herstrengthguide.com/products/natural-factors-whey-unflavored/\", \"name\": \"Natural Factors Whey Factors: Unflavored Guide | Her Strength Guide\", \"description\": \"Explore Natural Factors Whey Factors in unflavored \u00b7 2 lb. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/natural-factors-whey-unflavored/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/B005P0JMH2.webp\"}, \"dateModified\": \"2026-11-30\"}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/natural-factors-whey-unflavored/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Natural Factors Whey Factors\", \"item\": \"https://herstrengthguide.com/products/natural-factors-whey-unflavored/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/natural-factors-whey-unflavored/#article\", \"headline\": \"Natural Factors Whey Factors \u2014 Unflavored\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/natural-factors-whey-unflavored/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore Natural Factors Whey Factors in unflavored \u00b7 2 lb. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/natural-factors-whey-unflavored/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/natural-factors-whey-unflavored/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Does this purchase support Her Strength Guide?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. This page includes affiliate links. That commercial relationship does not establish that the product is right for you.\"}}]}]}"
+    ],
+    "affiliate_tags": [
+      "<a class=\"button\" target=\"_blank\" href=\"https://www.amazon.com/dp/B005P0JMH2?maas=maas_adg_api_577292471782986921_static_9_129&amp;ref_=aa_maas&amp;tag=maas&amp;aa_campaignid=lv_BJfCv6KZFaPak3Ugwq&amp;aa_adgroupid=lv_qNWXSO0RkpDSVR38qQ&amp;aa_creativeid=lv_y7UvZBfqwFrDkuaFTh&amp;m=AQ9D9YX2TEHKA\" rel=\"nofollow noopener sponsored\">"
+    ],
+    "html_sha256": "b53254d67ab88dba5721bb6421bd32971fa529d5f9bfa0841226aa1e0a5a86e9"
+  },
+  "/products/naturelo-plant-protein-vanilla/": {
+    "title": [
+      "NATURELO Plant Protein: Vanilla Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore NATURELO Plant Protein in vanilla \u00b7 20 servings. Compare its format, who it may suit, label limitations and alternatives before buying."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/naturelo-plant-protein-vanilla/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/naturelo-plant-protein-vanilla/#webpage\", \"url\": \"https://herstrengthguide.com/products/naturelo-plant-protein-vanilla/\", \"name\": \"NATURELO Plant Protein: Vanilla Guide | Her Strength Guide\", \"description\": \"Explore NATURELO Plant Protein in vanilla \u00b7 20 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/naturelo-plant-protein-vanilla/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/B09K29LFJV.webp\"}, \"dateModified\": \"2026-11-30\"}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/naturelo-plant-protein-vanilla/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"NATURELO Plant Protein\", \"item\": \"https://herstrengthguide.com/products/naturelo-plant-protein-vanilla/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/naturelo-plant-protein-vanilla/#article\", \"headline\": \"NATURELO Plant Protein \u2014 Vanilla\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/naturelo-plant-protein-vanilla/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore NATURELO Plant Protein in vanilla \u00b7 20 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/naturelo-plant-protein-vanilla/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/naturelo-plant-protein-vanilla/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Does this purchase support Her Strength Guide?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. This page includes affiliate links. That commercial relationship does not establish that the product is right for you.\"}}]}]}"
+    ],
+    "affiliate_tags": [
+      "<a class=\"button\" target=\"_blank\" href=\"https://www.amazon.com/dp/B09K29LFJV?maas=maas_adg_api_582234572461390431_static_9_129&amp;ref_=aa_maas&amp;tag=maas&amp;aa_campaignid=lv_szwHPaeshurXCegF0g&amp;aa_adgroupid=lv_Zxq6tk19pB0RlhyO3o&amp;aa_creativeid=lv_AK1q7CSQEH0XCMew5g&amp;m=A2W6BBFZZER1R5\" rel=\"nofollow noopener sponsored\">"
+    ],
+    "html_sha256": "3e49ac034eee45cf30d948894450d7920d72e2938f922cf8d471f7fe39d5e3cc"
+  },
+  "/products/sunwarrior-classic-plus-chocolate/": {
+    "title": [
+      "Sunwarrior Classic Plus: Chocolate Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore Sunwarrior Classic Plus in chocolate \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/sunwarrior-classic-plus-chocolate/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-classic-plus-chocolate/#webpage\", \"url\": \"https://herstrengthguide.com/products/sunwarrior-classic-plus-chocolate/\", \"name\": \"Sunwarrior Classic Plus: Chocolate Guide | Her Strength Guide\", \"description\": \"Explore Sunwarrior Classic Plus in chocolate \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-classic-plus-chocolate/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/B0HNMPQ22V.webp\"}, \"dateModified\": \"2026-11-30\"}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-classic-plus-chocolate/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Sunwarrior Classic Plus\", \"item\": \"https://herstrengthguide.com/products/sunwarrior-classic-plus-chocolate/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-classic-plus-chocolate/#article\", \"headline\": \"Sunwarrior Classic Plus \u2014 Chocolate\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-classic-plus-chocolate/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore Sunwarrior Classic Plus in chocolate \u00b7 30 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-classic-plus-chocolate/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-classic-plus-chocolate/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Does this purchase support Her Strength Guide?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. This page includes affiliate links. That commercial relationship does not establish that the product is right for you.\"}}]}]}"
+    ],
+    "affiliate_tags": [
+      "<a class=\"button\" target=\"_blank\" href=\"https://www.amazon.com/dp/B0HNMPQ22V?maas=maas_adg_api_583113554979802004_static_9_129&amp;ref_=aa_maas&amp;tag=maas&amp;aa_campaignid=lv_jgRxN6ps2P6RiZ4FQk&amp;aa_adgroupid=lv_LljCVzeMSGQXvDfbrV&amp;aa_creativeid=lv_qlc3pIOynrNtoVHSuu&amp;m=AFD7JTKW1TB67\" rel=\"nofollow noopener sponsored\">"
+    ],
+    "html_sha256": "b093d4bdc2f263fb24e404a0a7a7630a1a3a2cede13ef13f00a5a50da3264e28"
+  },
+  "/products/sunwarrior-clear-protein-lemon/": {
+    "title": [
+      "Sunwarrior Clear Protein: Lemon Ice Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore Sunwarrior Clear Protein in lemon ice \u00b7 15 servings. Compare its format, who it may suit, label limitations and alternatives before buying."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/sunwarrior-clear-protein-lemon/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-clear-protein-lemon/#webpage\", \"url\": \"https://herstrengthguide.com/products/sunwarrior-clear-protein-lemon/\", \"name\": \"Sunwarrior Clear Protein: Lemon Ice Guide | Her Strength Guide\", \"description\": \"Explore Sunwarrior Clear Protein in lemon ice \u00b7 15 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-clear-protein-lemon/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/B0GV1M27QX.webp\"}, \"dateModified\": \"2026-11-30\"}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-clear-protein-lemon/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Sunwarrior Clear Protein\", \"item\": \"https://herstrengthguide.com/products/sunwarrior-clear-protein-lemon/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-clear-protein-lemon/#article\", \"headline\": \"Sunwarrior Clear Protein \u2014 Lemon Ice\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-clear-protein-lemon/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore Sunwarrior Clear Protein in lemon ice \u00b7 15 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-clear-protein-lemon/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-clear-protein-lemon/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Does this purchase support Her Strength Guide?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. This page includes affiliate links. That commercial relationship does not establish that the product is right for you.\"}}]}]}"
+    ],
+    "affiliate_tags": [
+      "<a class=\"button\" target=\"_blank\" href=\"https://www.amazon.com/dp/B0GV1M27QX?maas=maas_adg_api_583113554979802004_static_9_129&amp;ref_=aa_maas&amp;tag=maas&amp;aa_campaignid=lv_qnIRrz91uIw4LNLU8a&amp;aa_adgroupid=lv_ah6XjRzvAvdS9Gd7lP&amp;aa_creativeid=lv_YEeCEWMewyHe4JG0jl&amp;m=AFD7JTKW1TB67\" rel=\"nofollow noopener sponsored\">"
+    ],
+    "html_sha256": "341ebffe8166ef1351f967bef67b9e8c75d590b03803aa0c995113d5a4c1cb39"
+  },
+  "/products/sunwarrior-creatine-unflavored/": {
+    "title": [
+      "Sunwarrior Creatine: Unflavored Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore Sunwarrior Creatine Monohydrate in unflavored \u00b7 60 servings. Compare its format, who it may suit, label limitations and alternatives before buying."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/sunwarrior-creatine-unflavored/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-creatine-unflavored/#webpage\", \"url\": \"https://herstrengthguide.com/products/sunwarrior-creatine-unflavored/\", \"name\": \"Sunwarrior Creatine: Unflavored Guide | Her Strength Guide\", \"description\": \"Explore Sunwarrior Creatine Monohydrate in unflavored \u00b7 60 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-creatine-unflavored/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/B09MR5D5YS.webp\"}, \"dateModified\": \"2026-11-30\"}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-creatine-unflavored/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Sunwarrior Creatine Monohydrate\", \"item\": \"https://herstrengthguide.com/products/sunwarrior-creatine-unflavored/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-creatine-unflavored/#article\", \"headline\": \"Sunwarrior Creatine Monohydrate \u2014 Unflavored\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-creatine-unflavored/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore Sunwarrior Creatine Monohydrate in unflavored \u00b7 60 servings. Compare its format, who it may suit, label limitations and alternatives before buying.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-creatine-unflavored/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-creatine-unflavored/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Does this purchase support Her Strength Guide?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. This page includes affiliate links. That commercial relationship does not establish that the product is right for you.\"}}]}]}"
+    ],
+    "affiliate_tags": [
+      "<a class=\"button\" target=\"_blank\" href=\"https://www.amazon.com/dp/B09MR5D5YS?maas=maas_adg_api_583113554979802004_static_9_129&amp;ref_=aa_maas&amp;tag=maas&amp;aa_campaignid=lv_88W24Svjfp1Pa2u1zc&amp;aa_adgroupid=lv_aLxeg1Tfz7aHLXgKt0&amp;aa_creativeid=lv_rwl7eV0GSI4o1nhKjy&amp;m=AFD7JTKW1TB67\" rel=\"nofollow noopener sponsored\">"
+    ],
+    "html_sha256": "ea3cc8b9e8dfa89cb15e0d77e3f8e27d3ab6e32bbc790fbe61161f528638e6ab"
+  },
+  "/products/sunwarrior-warrior-blend-unflavored/": {
+    "title": [
+      "Sunwarrior Warrior Blend: Unflavored 375g Guide | Her Strength Guide"
+    ],
+    "description": [
+      "Explore Sunwarrior Warrior Blend Unflavored 375g (15 servings): compare the label, dietary fit and limitations, and distinguish it from the 750g package."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/products/sunwarrior-warrior-blend-unflavored/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-warrior-blend-unflavored/#webpage\", \"url\": \"https://herstrengthguide.com/products/sunwarrior-warrior-blend-unflavored/\", \"name\": \"Sunwarrior Warrior Blend: Unflavored 375g Guide | Her Strength Guide\", \"description\": \"Explore Sunwarrior Warrior Blend Unflavored 375g (15 servings): compare the label, dietary fit and limitations, and distinguish it from the 750g package.\", \"inLanguage\": \"en-US\", \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-warrior-blend-unflavored/#breadcrumb\"}, \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"url\": \"https://herstrengthguide.com/\", \"name\": \"Her Strength Guide\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://herstrengthguide.com/assets/B07176RL5T.webp\"}, \"dateModified\": \"2026-11-30\"}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-warrior-blend-unflavored/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Product library\", \"item\": \"https://herstrengthguide.com/products/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Sunwarrior Warrior Blend\", \"item\": \"https://herstrengthguide.com/products/sunwarrior-warrior-blend-unflavored/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-warrior-blend-unflavored/#article\", \"headline\": \"Sunwarrior Warrior Blend \u2014 Unflavored 375g (15 Servings)\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-warrior-blend-unflavored/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"description\": \"Explore Sunwarrior Warrior Blend Unflavored 375g (15 servings): compare the label, dietary fit and limitations, and distinguish it from the 750g package.\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/products/sunwarrior-warrior-blend-unflavored/#webpage\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/products/sunwarrior-warrior-blend-unflavored/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Has Her Strength Guide tested it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. This profile uses published information and does not claim taste tests or personal use.\"}}, {\"@type\": \"Question\", \"name\": \"Why is there no Buy on Amazon button?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"We only activate purchase links when the specific product and destination have been checked. You can still use the guides to understand the relevant choices.\"}}]}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "0157240d8268f55e801cc2c4cbc80e91c2a3cb0263cab752d1293c4676ab9eba"
+  },
+  "/guides/choosing-protein/": {
+    "title": [
+      "Protein Powder for Women Over 40: Choose Without Guesswork"
+    ],
+    "description": [
+      "Choosing protein powder for women over 40? Use our 3-step decision map to find your protein gap, match dietary needs and compare true cost per 25g. Start here."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/guides/choosing-protein/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/guides/choosing-protein/#webpage\", \"url\": \"https://herstrengthguide.com/guides/choosing-protein/\", \"name\": \"Protein Powder for Women Over 40: Choose Without Guesswork\", \"description\": \"Choosing protein powder for women over 40? Use our 3-step decision map to find your protein gap, match dietary needs and compare true cost per 25g. Start here.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/guides/choosing-protein/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/guides/choosing-protein/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Guides\", \"item\": \"https://herstrengthguide.com/guides/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Protein Powder for Women Over 40: A Buying Guide\", \"item\": \"https://herstrengthguide.com/guides/choosing-protein/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/guides/choosing-protein/#article\", \"headline\": \"Protein Powder for Women Over 40: A Buying Guide\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/guides/choosing-protein/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"citation\": [\"https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/\", \"https://pubmed.ncbi.nlm.nih.gov/28642676/\", \"https://link.springer.com/article/10.1186/s12970-017-0177-8\", \"https://choice.wetestyoutrust.com/\", \"https://www.nsfsport.com/certified-products/\"], \"about\": {\"@type\": \"Thing\", \"name\": \"protein powder\"}, \"description\": \"Choosing protein powder for women over 40? Use our 3-step decision map to find your protein gap, match dietary needs and compare true cost per 25g. Start here.\"}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "fe4797aadb36b5a6f4491d190a24253146cf0df9e123c58f36545aaf3b808d50"
+  },
+  "/guides/creatine-basics/": {
+    "title": [
+      "Creatine for Women Over 50: Evidence &amp; Product Comparison"
+    ],
+    "description": [
+      "Choosing creatine after 50? Compare two unflavored monohydrate powders, labeled amounts, package differences and menopause research, with guidance for women 40+."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/guides/creatine-basics/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/guides/creatine-basics/#webpage\", \"url\": \"https://herstrengthguide.com/guides/creatine-basics/\", \"name\": \"Creatine for Women Over 50: Evidence & Product Comparison\", \"description\": \"Choosing creatine after 50? Compare two unflavored monohydrate powders, labeled amounts, package differences and menopause research, with guidance for women 40+.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/guides/creatine-basics/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/guides/creatine-basics/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Guides\", \"item\": \"https://herstrengthguide.com/guides/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Creatine for Women Over 50: Evidence & Product Comparison\", \"item\": \"https://herstrengthguide.com/guides/creatine-basics/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/guides/creatine-basics/#article\", \"headline\": \"Creatine for Women Over 50: Evidence & Product Comparison\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/guides/creatine-basics/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\"}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "b128454df211ac80e4e48c616521abd38accd2e3dc42fd7a103130ad04565744"
+  },
+  "/guides/without-sweeteners/": {
+    "title": [
+      "Protein Powder Without Stevia: How to Check Labels"
+    ],
+    "description": [
+      "Want protein powder without stevia? Check ingredient names, compare unsweetened and unflavored labels, and use our ingredient checker on the exact package."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/guides/without-sweeteners/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/guides/without-sweeteners/#webpage\", \"url\": \"https://herstrengthguide.com/guides/without-sweeteners/\", \"name\": \"Protein Powder Without Stevia: How to Check Labels\", \"description\": \"Want protein powder without stevia? Check ingredient names, compare unsweetened and unflavored labels, and use our ingredient checker on the exact package.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/guides/without-sweeteners/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/guides/without-sweeteners/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Guides\", \"item\": \"https://herstrengthguide.com/guides/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Protein Powder Without Stevia: How to Check Labels\", \"item\": \"https://herstrengthguide.com/guides/without-sweeteners/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/guides/without-sweeteners/#article\", \"headline\": \"Protein Powder Without Stevia: How to Check Labels\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/guides/without-sweeteners/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"citation\": [\"https://www.fda.gov/food/food-additives-petitions/high-intensity-sweeteners\", \"https://sunwarriorsupport.zendesk.com/hc/en-us/articles/36685649171476-Sweeteners-Unflavored-Products\"], \"description\": \"Want protein powder without stevia? Check ingredient names, compare unsweetened and unflavored labels, and use our ingredient checker on the exact package.\"}]}",
+      "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/guides/without-sweeteners/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Does stevia-free mean unsweetened?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u201cStevia-free,\u201d \u201cunsweetened\u201d and \u201cunflavored\u201d answer three different questions \u2014 and a \u201cyes\u201d to one says nothing about the other two. A powder can be stevia-free yet still sweetened with something else, and \u201cunflavored\u201d is no substitute for reading the panel.\"}}, {\"@type\": \"Question\", \"name\": \"What can you expect from an unflavored powder?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"We haven't taste-tested these powders, so this section describes what the label says, not how the powder tastes. An unflavored label doesn't promise a neutral taste or texture. Check the mixing directions and choose a suitable package size before making a larger commitment.\"}}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "82959ab0ae66d1c51447269afe77801fa3df40dad1ce2e76b1e2ceb6fcf81be9"
+  },
+  "/comparisons/protein-types/": {
+    "title": [
+      "Whey vs Plant, Casein &amp; Egg: Compare Protein Types"
+    ],
+    "description": [
+      "Compare five protein sources \u2014 whey concentrate, whey isolate, casein, egg and plant \u2014 by label facts, not taste tests."
+    ],
+    "canonical": [
+      "https://herstrengthguide.com/comparisons/protein-types/"
+    ],
+    "schema": [
+      "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://herstrengthguide.com/comparisons/protein-types/#webpage\", \"url\": \"https://herstrengthguide.com/comparisons/protein-types/\", \"name\": \"Whey vs Plant, Casein & Egg: Compare Protein Types\", \"description\": \"Compare five protein sources \u2014 whey concentrate, whey isolate, casein, egg and plant \u2014 by label facts, not taste tests.\", \"inLanguage\": \"en-US\", \"dateModified\": \"2026-11-30\", \"isPartOf\": {\"@id\": \"https://herstrengthguide.com/#website\"}, \"breadcrumb\": {\"@id\": \"https://herstrengthguide.com/comparisons/protein-types/#breadcrumb\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://herstrengthguide.com/comparisons/protein-types/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://herstrengthguide.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Whey vs Plant, Casein & Egg: Compare Protein Types\", \"item\": \"https://herstrengthguide.com/comparisons/protein-types/\"}]}, {\"@type\": \"Organization\", \"@id\": \"https://herstrengthguide.com/#publisher\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\"}, {\"@type\": \"WebSite\", \"@id\": \"https://herstrengthguide.com/#website\", \"name\": \"Her Strength Guide\", \"url\": \"https://herstrengthguide.com/\", \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}}, {\"@type\": \"Article\", \"@id\": \"https://herstrengthguide.com/comparisons/protein-types/#article\", \"headline\": \"Whey vs Plant, Casein & Egg: Compare Protein Types\", \"mainEntityOfPage\": {\"@id\": \"https://herstrengthguide.com/comparisons/protein-types/#webpage\"}, \"author\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"publisher\": {\"@id\": \"https://herstrengthguide.com/#publisher\"}, \"dateModified\": \"2026-11-30\", \"inLanguage\": \"en-US\", \"citation\": [\"https://www.fda.gov/consumers/consumer-updates/have-food-allergies-read-label\"], \"description\": \"Compare five protein sources \u2014 whey concentrate, whey isolate, casein, egg and plant \u2014 by label facts, not taste tests.\"}, {\"@type\": \"FAQPage\", \"@id\": \"https://herstrengthguide.com/comparisons/protein-types/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Is whey isolate automatically the best choice after 40?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No universal winner is established here. Compare the actual label and dietary fit; the type name does not prove suitability for everyone or safety for milk allergy.\"}}, {\"@type\": \"Question\", \"name\": \"Can I compare scoops across brands?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Compare labeled protein grams, not scoop size alone. A scoop is a measure of powder, and different formulas can provide different protein amounts.\"}}, {\"@type\": \"Question\", \"name\": \"Does unflavored mean no sweeteners?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Check the complete current ingredient list. Unflavored, unsweetened and stevia-free are different label questions. Read how to check labels for stevia and sweeteners .\"}}]}]}"
+    ],
+    "affiliate_tags": [],
+    "html_sha256": "a4ddfbdd2e307a66ba274866de827d0d65be894680749d828df61a90ad5abe0d"
+  }
+}

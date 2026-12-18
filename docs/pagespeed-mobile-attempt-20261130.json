@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-30",
+  "url": "https://herstrengthguide.com/",
+  "strategy": "mobile",
+  "status": "connection_timeout",
+  "endpoint": "www.googleapis.com/pagespeedonline/v5/runPagespeed",
+  "connect_timeout_seconds": 50,
+  "scores": null,
+  "field_core_web_vitals": null
+}

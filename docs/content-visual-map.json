@@ -1,0 +1,17 @@
+{
+  "/guides/choosing-protein/": {
+    "index_asset": "/assets/protein-choice.svg",
+    "article_visual": "semantic HTML decision map",
+    "source": "original editorial diagram from existing guide; not a product test"
+  },
+  "/guides/creatine-basics/": {
+    "index_asset": "/assets/creatine-evidence.svg",
+    "article_visual": "semantic HTML decision map",
+    "source": "original editorial diagram from existing guide; not a product test"
+  },
+  "/guides/without-sweeteners/": {
+    "index_asset": "/assets/sweetener-labels.svg",
+    "article_visual": "semantic HTML decision map",
+    "source": "original editorial diagram from existing guide; not a product test"
+  }
+}

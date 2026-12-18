@@ -1,0 +1,23 @@
+[
+  {
+    "url": "/guides/choosing-protein/",
+    "added_decision_body_words": 932,
+    "updated": "2026-11-16",
+    "keyword_basis": "existing keyword-map-reviewed.csv; no new volume claims",
+    "clinical_scope": "SCI01 ingredient-level evidence only; no personalized intake or efficacy guarantee"
+  },
+  {
+    "url": "/guides/creatine-basics/",
+    "added_decision_body_words": 1144,
+    "updated": "2026-11-16",
+    "keyword_basis": "existing keyword-map-reviewed.csv; no new volume claims",
+    "clinical_scope": "SCI01 ingredient-level evidence only; no personalized intake or efficacy guarantee"
+  },
+  {
+    "url": "/guides/without-sweeteners/",
+    "added_decision_body_words": 580,
+    "updated": "2026-11-16",
+    "keyword_basis": "existing keyword-map-reviewed.csv; no new volume claims",
+    "clinical_scope": "SCI01 ingredient-level evidence only; no personalized intake or efficacy guarantee"
+  }
+]

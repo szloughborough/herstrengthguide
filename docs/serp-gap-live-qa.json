@@ -1,0 +1,26 @@
+[
+  {
+    "url": "/guides/choosing-protein/",
+    "status": 200,
+    "content_present": true,
+    "robots": "index, follow"
+  },
+  {
+    "url": "/guides/creatine-basics/",
+    "status": 200,
+    "content_present": true,
+    "robots": "index, follow"
+  },
+  {
+    "url": "/guides/without-sweeteners/",
+    "status": 200,
+    "content_present": true,
+    "robots": "index, follow"
+  },
+  {
+    "url": "/gap-tools.js?v=1",
+    "status": 200,
+    "content_present": true,
+    "robots": "index, follow"
+  }
+]

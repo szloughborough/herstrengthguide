@@ -1,0 +1,18 @@
+{
+  "basis": "User screenshots; date range and average positions unavailable",
+  "observations": {
+    "guide_impressions": 14,
+    "home_impressions": 7,
+    "training_impressions": 2,
+    "protein_impressions": 1,
+    "clicks": 0
+  },
+  "changes": [
+    "Guide title and description sharpened",
+    "Exact-product comparison moved earlier",
+    "50+ choice FAQ and 40+ applicability answered",
+    "Category browsing separated from guide choice intent",
+    "Contextual inbound links and social metadata updated"
+  ],
+  "assessment": "Small-sample optimization hypothesis, not a proven title/CTR diagnosis. No ranking guarantee. Preserve URLs and indexing; no new paid research."
+}

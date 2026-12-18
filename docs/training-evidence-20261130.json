@@ -1,0 +1,30 @@
+{
+  "path": "/training/",
+  "sources": [
+    "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html",
+    "https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html",
+    "https://www.niddk.nih.gov/health-information/weight-management/tips-get-active/tips-starting-physical-activity",
+    "https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/health-tips-for-adults"
+  ],
+  "claims": {
+    "CDC_ADULT": "General adult aerobic/strengthening framework; not a personal starting workout",
+    "CDC_COUNTS": "Activity examples and repetition/set terms",
+    "NIDDK_START": "Start gradually; consult about activity restrictions/disabilities",
+    "NIDDK_RECOVERY": "At least a rest day before working the same muscle groups"
+  },
+  "original_material": [
+    "Preparation checklist",
+    "Trainer questions",
+    "Training-record fields",
+    "Blank CSV"
+  ],
+  "visuals": {
+    "article_and_guide_index": "/assets/strength-training.webp",
+    "credit": "Anna Shvets / Pexels 4587381, existing asset",
+    "diagram": "Original semantic HTML preparation steps"
+  },
+  "limits": [
+    "No personalized program, load or progression plan",
+    "No claimed coaching, clinical review or supplement requirement"
+  ]
+}

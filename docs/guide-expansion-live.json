@@ -1,0 +1,20 @@
+[
+  {
+    "path": "/guides/choosing-protein/",
+    "status": 200,
+    "new_content": true,
+    "index": "index, follow"
+  },
+  {
+    "path": "/guides/creatine-basics/",
+    "status": 200,
+    "new_content": true,
+    "index": "index, follow"
+  },
+  {
+    "path": "/guides/without-sweeteners/",
+    "status": 200,
+    "new_content": true,
+    "index": "index, follow"
+  }
+]

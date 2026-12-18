@@ -1,0 +1,167 @@
+[
+  {
+    "asin": "B0D64HBCQF",
+    "url": "/products/legion-creatine-unflavored/",
+    "specifications": {
+      "servings": "60 (selected offer)",
+      "serving_size": "5g creatine monohydrate (manufacturer)",
+      "protein": "Not applicable: creatine, not protein powder",
+      "sweeteners": "Manufacturer describes a single-ingredient formula"
+    },
+    "purchase_ctas": 1,
+    "sources": [
+      "https://legionathletics.com/products/supplements/micronized-creatine-monohydrate/"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  },
+  {
+    "asin": "B07HHJ1CHX",
+    "url": "/products/legion-casein-french-vanilla/",
+    "specifications": {
+      "servings": "Not established for this flavor",
+      "serving_size": "Use current French Vanilla panel",
+      "protein": "Manufacturer sections differ; omitted",
+      "sweeteners": "Check current French Vanilla ingredients"
+    },
+    "purchase_ctas": 1,
+    "sources": [
+      "https://legionathletics.com/products/supplements/casein-protein-powder/"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  },
+  {
+    "asin": "B005P0JMH2",
+    "url": "/products/natural-factors-whey-unflavored/",
+    "specifications": {
+      "servings": "Confirm selected 2 lb package",
+      "serving_size": "26g powder (manufacturer)",
+      "protein": "19g (manufacturer)",
+      "sweeteners": "Unflavored; confirm current full ingredients"
+    },
+    "purchase_ctas": 1,
+    "sources": [
+      "https://naturalfactors.com/collections/category-proteins-whey/products/whey-protein-unflavored"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  },
+  {
+    "asin": "B0F978DLDW",
+    "url": "/products/legion-egg-protein-french-vanilla/",
+    "specifications": {
+      "servings": "20 (selected listing)",
+      "serving_size": "Not established for French Vanilla",
+      "protein": "Not established for French Vanilla",
+      "sweeteners": "Check current French Vanilla ingredients"
+    },
+    "purchase_ctas": 1,
+    "sources": [
+      "https://legionathletics.com/products/supplements/egg-white-protein-powder/"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  },
+  {
+    "asin": "B09K29LFJV",
+    "url": "/products/naturelo-plant-protein-vanilla/",
+    "specifications": {
+      "servings": "20 (selected listing)",
+      "serving_size": "Not established for Vanilla",
+      "protein": "Not established for Vanilla",
+      "sweeteners": "Organic stevia (manufacturer); not unsweetened"
+    },
+    "purchase_ctas": 1,
+    "sources": [
+      "https://naturelo.com/products/organic-plant-protein-powder"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  },
+  {
+    "asin": "B0GV1M27QX",
+    "url": "/products/sunwarrior-clear-protein-lemon/",
+    "specifications": {
+      "servings": "15 (selected listing)",
+      "serving_size": "Use current Lemon Ice panel",
+      "protein": "19g (manufacturer)",
+      "sweeteners": "Steviol glycosides and monk fruit; not unsweetened"
+    },
+    "purchase_ctas": 1,
+    "sources": [
+      "https://sunwarrior.com/products/clear-protein-lemon-ice"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  },
+  {
+    "asin": "B0HNMPQ22V",
+    "url": "/products/sunwarrior-classic-plus-chocolate/",
+    "specifications": {
+      "servings": "30 (retailer listing label)",
+      "serving_size": "Not established from the reference label",
+      "protein": "17g (retailer listing label)",
+      "sweeteners": "Chocolate flavor; check current sweeteners"
+    },
+    "purchase_ctas": 1,
+    "sources": [
+      "https://sunwarrior.com/products/classic-plus-protein-chocolate"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  },
+  {
+    "asin": "B09MR5D5YS",
+    "url": "/products/sunwarrior-creatine-unflavored/",
+    "specifications": {
+      "servings": "60 (300g retailer listing label)",
+      "serving_size": "5g creatine (retailer listing label)",
+      "protein": "Not applicable: creatine, not protein powder",
+      "sweeteners": "Unflavored; confirm current full ingredients"
+    },
+    "purchase_ctas": 1,
+    "sources": [
+      "https://sunwarrior.com/products/active-creatine"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  },
+  {
+    "asin": "B0F7J5CC4X",
+    "url": "/products/legion-whey-concentrate-vanilla/",
+    "specifications": {
+      "servings": "30 (selected listing)",
+      "serving_size": "Not established for French Vanilla",
+      "protein": "Not established for French Vanilla",
+      "sweeteners": "Check current French Vanilla ingredients"
+    },
+    "purchase_ctas": 0,
+    "sources": [
+      "https://legionathletics.com/products/supplements/whey-protein-concentrate/"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  },
+  {
+    "asin": "B07176RL5T",
+    "url": "/products/sunwarrior-warrior-blend-unflavored/",
+    "specifications": {
+      "servings": "15 (375g retailer front label)",
+      "serving_size": "25g calculated as 375g \u00f7 15; scoop label not verified",
+      "protein": "19g (375g retailer front label)",
+      "sweeteners": "Front label says unflavored / unsweetened; confirm full ingredients"
+    },
+    "purchase_ctas": 0,
+    "sources": [
+      "https://sunwarrior.com/products/warrior-blend-organic-unflavored"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  },
+  {
+    "asin": "B01EXHI95S",
+    "url": "/products/legion-whey-isolate-unflavored/",
+    "specifications": {
+      "servings": "30 (selected listing)",
+      "serving_size": "Not established for this version",
+      "protein": "Conflicting retailer values; omitted",
+      "sweeteners": "Unflavored; confirm current full ingredients"
+    },
+    "purchase_ctas": 0,
+    "sources": [
+      "https://legionathletics.com/products/supplements/whey-protein-powder/"
+    ],
+    "image_policy": "Exact existing hero image, or branded fallback if no matched product image"
+  }
+]
