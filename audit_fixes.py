@@ -63,6 +63,7 @@ def apply(pages,out):
   digest=hashlib.sha256(h.encode()).hexdigest();old=state.get(path,{})
   modified=old.get('modified',DATE) if old.get('hash')==digest else GAP_REVISED.get(path,DATE)
   if path in GAP_REVISED:modified=GAP_REVISED[path]
+  if path.startswith('/products/') and path!='/products/':modified='2026-12-18'
   state[path]={'hash':digest,'modified':modified,'publication_date':'unknown; not invented'}
   url=BASE+path
   if not graph:

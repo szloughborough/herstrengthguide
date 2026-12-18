@@ -61,6 +61,8 @@ apply_gsc_december(pages)
 apply_audit_fixes(pages,OUT)
 from design_phase2 import apply as apply_design_phase2
 apply_design_phase2(pages,OUT)
+from product_layout import apply as apply_product_layout
+apply_product_layout(pages,OUT)
 for path,html in pages.items():
  target=OUT/path.strip('/')/'index.html';target.parent.mkdir(parents=True,exist_ok=True);target.write_text(html,encoding='utf-8')
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://herstrengthguide.com/sitemap.xml\n')

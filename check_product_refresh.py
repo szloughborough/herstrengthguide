@@ -17,7 +17,7 @@ for asin, path in paths.items():
     assert not re.search(r'\binspected\b|tub we inspected', h, re.I), path
     for field in ['Servings', 'Serving size', 'Protein per serving', 'Sweetener status']:
         assert '<th scope="row">' + field + '</th>' in body, (path, field)
-    distinct = re.search(r'<h2>What distinguishes .*?</h2><p>(.*?)</p>', body, re.S)
+    distinct = re.search(r'<h2[^>]*>What distinguishes .*?</h2><p>(.*?)</p>', body, re.S)
     assert distinct and 40 <= len(plain(distinct[1]).split()) <= 60, path
     ctas = re.findall(r'<a\b[^>]*rel="[^"]*sponsored[^"]*"[^>]*>.*?</a>', h, re.S)
     if asin in links:
@@ -52,7 +52,7 @@ for asin, path in paths.items():
     if asin == 'B005P0JMH2':
         assert 'A plant-based label is not proof' not in body
     if asin == 'B07176RL5T':
-        assert len(re.findall('<h2>[^<]*375g', body)) >= 2
+        assert len(re.findall('<h2[^>]*>[^<]*375g', body)) >= 2
         assert all(x in body for x in ['375g ÷ 15', 'not a verified scoop label', '814784024295', '750g label review'])
         assert '<td>Unflavored 375g · 15 servings</td>' in body
     if asin in ['B07HHJ1CHX', 'B0F978DLDW', 'B005P0JMH2', 'B09K29LFJV', 'B07176RL5T']:
@@ -63,6 +63,6 @@ for asin, path in paths.items():
         assert 'Compare creatine formats and label amounts' in body
     rows.append({'url': path, 'purchase_ctas': len(ctas), 'exact_variant_spec_rows': 8, 'distinction_words': len(plain(distinct[1]).split())})
 assert all(incoming.values()), incoming
-report = {'products': rows, 'peer_inbound': {p: len(s) for p, s in incoming.items()}, 'purchase_products': len(links), 'purchase_entries': sum(x['purchase_ctas'] for x in rows), 'errors': [], 'visual_qa': 'No current screenshot verification; prior CUA connection timeouts'}
+report = {'products': rows, 'peer_inbound': {p: len(s) for p, s in incoming.items()}, 'purchase_products': len(links), 'purchase_entries': sum(x['purchase_ctas'] for x in rows), 'errors': [], 'visual_qa': 'See docs/product-layout-browser-20261218.json and docs/product-layout-final-browser-20261218.json for Chrome screenshots and interaction checks'}
 (ROOT / 'docs/product-refresh-qa-20261130.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
 print(json.dumps(report))

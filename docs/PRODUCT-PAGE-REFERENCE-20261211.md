@@ -23,4 +23,4 @@ The reference is a direct-to-consumer demonstration with cart, bundles, shipping
 
 Preserve all existing URLs, metadata, canonical, structured data, keyword ownership, affiliate destinations, analytics and factual product information. Start with one purchase-enabled product, one reference-only version and the no-image profile; inspect desktop/mobile before applying the shared template to all 11 profiles.
 
-This file records the requested reference and concrete adaptation. It does not claim the new template is implemented or deployed. Existing content improvements remain on the local content branch.
+Implemented on 2026-12-18 for all 11 product profiles. See PRODUCT-LAYOUT-20261218.md for changes, Amazon evidence limitations and actual browser QA. Deployment status is recorded separately in DEPLOYMENT.json.

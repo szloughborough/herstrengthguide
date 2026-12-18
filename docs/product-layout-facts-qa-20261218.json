@@ -1,0 +1,87 @@
+{
+  "products": [
+    {
+      "url": "/products/legion-creatine-unflavored/",
+      "purchase_ctas": 1,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 47
+    },
+    {
+      "url": "/products/legion-casein-french-vanilla/",
+      "purchase_ctas": 1,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 45
+    },
+    {
+      "url": "/products/natural-factors-whey-unflavored/",
+      "purchase_ctas": 1,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 48
+    },
+    {
+      "url": "/products/legion-egg-protein-french-vanilla/",
+      "purchase_ctas": 1,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 46
+    },
+    {
+      "url": "/products/naturelo-plant-protein-vanilla/",
+      "purchase_ctas": 1,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 47
+    },
+    {
+      "url": "/products/sunwarrior-clear-protein-lemon/",
+      "purchase_ctas": 1,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 48
+    },
+    {
+      "url": "/products/sunwarrior-classic-plus-chocolate/",
+      "purchase_ctas": 1,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 50
+    },
+    {
+      "url": "/products/sunwarrior-creatine-unflavored/",
+      "purchase_ctas": 1,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 49
+    },
+    {
+      "url": "/products/legion-whey-concentrate-vanilla/",
+      "purchase_ctas": 0,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 45
+    },
+    {
+      "url": "/products/sunwarrior-warrior-blend-unflavored/",
+      "purchase_ctas": 0,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 49
+    },
+    {
+      "url": "/products/legion-whey-isolate-unflavored/",
+      "purchase_ctas": 0,
+      "exact_variant_spec_rows": 8,
+      "distinction_words": 46
+    }
+  ],
+  "peer_inbound": {
+    "/products/legion-creatine-unflavored/": 1,
+    "/products/legion-casein-french-vanilla/": 3,
+    "/products/natural-factors-whey-unflavored/": 3,
+    "/products/legion-egg-protein-french-vanilla/": 3,
+    "/products/naturelo-plant-protein-vanilla/": 3,
+    "/products/sunwarrior-clear-protein-lemon/": 3,
+    "/products/sunwarrior-classic-plus-chocolate/": 3,
+    "/products/sunwarrior-creatine-unflavored/": 1,
+    "/products/legion-whey-concentrate-vanilla/": 5,
+    "/products/sunwarrior-warrior-blend-unflavored/": 5,
+    "/products/legion-whey-isolate-unflavored/": 3
+  },
+  "purchase_products": 8,
+  "purchase_entries": 8,
+  "errors": [],
+  "visual_qa": "See docs/product-layout-browser-20261218.json and docs/product-layout-final-browser-20261218.json for Chrome screenshots and interaction checks"
+}

@@ -1,0 +1,402 @@
+{
+  "deployment": "00f16e9d74c541758873330b40e2f12f",
+  "resources": 79,
+  "checks": [
+    {
+      "path": "/design-phase2.css",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/design-phase2.js",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/design-products.json",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/gap-tools.js",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/product-layout.css",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/style.css",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/ux.js",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/training/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/start-here/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/reviews/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/reviews/warrior-blend-unflavored/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/protein/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/sunwarrior-warrior-blend-unflavored/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/sunwarrior-creatine-unflavored/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/sunwarrior-clear-protein-lemon/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/sunwarrior-classic-plus-chocolate/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/naturelo-plant-protein-vanilla/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/natural-factors-whey-unflavored/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/legion-whey-isolate-unflavored/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/legion-whey-concentrate-vanilla/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/legion-egg-protein-french-vanilla/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/legion-creatine-unflavored/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/products/legion-casein-french-vanilla/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/privacy/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/our-approach/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/guides/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/guides/without-sweeteners/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/guides/creatine-basics/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/guides/choosing-protein/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/downloads/beginner-strength-log.csv",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/disclosure/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/creatine/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/contact/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/comparisons/protein-types/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/authors/",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/B005P0JMH2.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/B07176RL5T.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/B07HHJ1CHX.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/B09K29LFJV.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/B09MR5D5YS.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/B0D64HBCQF.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/B0F7J5CC4X.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/B0F978DLDW.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/B0GV1M27QX.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/B0HNMPQ22V.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/blog-creatine.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/blog-protein.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/blog-sweeteners.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/blog-types.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/blog-warrior.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/creatine-evidence.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/creatine-guide-mobile.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/creatine-guide.png",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/creatine-guide.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/icon.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/logo-horizontal.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/logo-reversed.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/protein-buying-guide-mobile.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/protein-buying-guide.png",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/protein-buying-guide.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/protein-choice.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/protein-types-guide-mobile.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/protein-types-guide.png",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/protein-types-guide.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/share-default.jpg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/strength-training.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/sweetener-guide-mobile.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/sweetener-guide.png",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/sweetener-guide.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/sweetener-labels.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/training-session.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/training-support.webp",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/warrior-version-guide-mobile.svg",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/warrior-version-guide.png",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/warrior-version-guide.svg",
+      "status": 200,
+      "match": true
+    }
+  ],
+  "errors": []
+}

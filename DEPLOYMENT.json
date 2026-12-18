@@ -3,16 +3,16 @@
   "account": "Szloughborough account",
   "worker": "her-strength-guide",
   "url": "https://her-strength-guide.szloughborough.workers.dev/",
-  "deployment_id": "40fa7cff84124df9bd0bc727f25f743f",
-  "source_commit": "22ad718",
+  "deployment_id": "00f16e9d74c541758873330b40e2f12f",
+  "source_commit": "fe10dbf",
   "github": "https://github.com/szloughborough/herstrengthguide",
   "indexing": "production index,follow; preview noindex",
   "custom_domain": "https://herstrengthguide.com",
   "pages": 29,
   "product_pages": 11,
   "affiliate_products": 8,
-  "live_checks": "docs/blog-photos-live-20261211.json",
-  "modified_on": "2026-12-11",
+  "live_checks": "docs/product-layout-live-20261218.json",
+  "modified_on": "2026-12-18",
   "live_verified": true,
   "product_seo": "11 pages passed emitted-HTML SEO checks",
   "tracking": {
@@ -24,7 +24,7 @@
   },
   "gsc_sitemap": "submitted by user; dashboard status not inspected",
   "indexing_verified_pages": 29,
-  "content_updated": "2026-12-11",
+  "content_updated": "2026-12-18",
   "content_expansion_live": [
     {
       "path": "/guides/choosing-protein/",
@@ -171,8 +171,10 @@
   "sitewide_live_checks": "website/docs/sitewide-live-20261130.json",
   "training_expansion": "1290-word sourced orientation and original downloadable blank CSV; article/index image and internal links",
   "autonomous_followup_live_checks": "website/docs/autonomous-followup-live-20261130.json",
-  "content_gap_refresh": "Six articles and three topic hubs updated; product template reference documented only, not implemented",
+  "content_gap_refresh": "Six articles and three topic hubs updated; product template implemented 2026-12-18",
   "article_images": "Five original responsive article diagrams; existing training photography retained; 15 assets; article/list/sharing integration",
   "blog_card_images": "Five AI-generated fictional editorial photographs; original real training photograph retained; diagrams remain in articles; 78 resources verified",
-  "github_sync": "2026-12-18: source snapshot via GitHub connector; screenshots and original large generated PNGs retained locally"
+  "github_commit": "dee6c7f723cf6f105cf2b18553f005472d77602c",
+  "github_sync": "2026-12-18: 220 website source/assets/documents files verified; original large PNGs and screenshot archives retained locally",
+  "product_layout": "11 product pages restructured; Chrome checks at 1440/768/390; 79 live resources byte-matched"
 }

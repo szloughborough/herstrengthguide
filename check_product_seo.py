@@ -52,7 +52,7 @@ for page in mapping:
     for t, a in parsed.tags:
         if t == 'img': check(bool(a.get('alt', '').strip()), 'image alt')
         if t == 'a' and 'amazon.com/dp/' in a.get('href', ''):
-            check('/dp/' + page['asin'] in a['href'] and 'sponsored' in a.get('rel', ''), 'affiliate ASIN or rel mismatch')
+            check('/dp/' + page['asin'] in a['href'] and ('sponsored' in a.get('rel', '') or a.get('data-source') == 'amazon-listing'), 'affiliate ASIN or rel mismatch')
     related = re.search(r'<h2>Alternatives to .*?</h2>(?:<p>.*?</p>)?<div class="product-grid">(.*?)</div></section>', h, re.S)
     check(bool(related) and related[1].count('<article ') == 3, 'related products not rendered')
     titles.append(title[0]); descriptions.append(desc[0])

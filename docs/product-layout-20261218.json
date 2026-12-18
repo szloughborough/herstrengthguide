@@ -1,0 +1,90 @@
+[
+  {
+    "asin": "B0D64HBCQF",
+    "path": "/products/legion-creatine-unflavored/",
+    "matched_image": true,
+    "amazon_version_match": true,
+    "purchase_link": true,
+    "gallery_images": 1
+  },
+  {
+    "asin": "B07HHJ1CHX",
+    "path": "/products/legion-casein-french-vanilla/",
+    "matched_image": true,
+    "amazon_version_match": true,
+    "purchase_link": true,
+    "gallery_images": 1
+  },
+  {
+    "asin": "B005P0JMH2",
+    "path": "/products/natural-factors-whey-unflavored/",
+    "matched_image": true,
+    "amazon_version_match": true,
+    "purchase_link": true,
+    "gallery_images": 1
+  },
+  {
+    "asin": "B0F978DLDW",
+    "path": "/products/legion-egg-protein-french-vanilla/",
+    "matched_image": true,
+    "amazon_version_match": true,
+    "purchase_link": true,
+    "gallery_images": 1
+  },
+  {
+    "asin": "B09K29LFJV",
+    "path": "/products/naturelo-plant-protein-vanilla/",
+    "matched_image": true,
+    "amazon_version_match": true,
+    "purchase_link": true,
+    "gallery_images": 1
+  },
+  {
+    "asin": "B0GV1M27QX",
+    "path": "/products/sunwarrior-clear-protein-lemon/",
+    "matched_image": true,
+    "amazon_version_match": true,
+    "purchase_link": true,
+    "gallery_images": 1
+  },
+  {
+    "asin": "B0HNMPQ22V",
+    "path": "/products/sunwarrior-classic-plus-chocolate/",
+    "matched_image": true,
+    "amazon_version_match": true,
+    "purchase_link": true,
+    "gallery_images": 1
+  },
+  {
+    "asin": "B09MR5D5YS",
+    "path": "/products/sunwarrior-creatine-unflavored/",
+    "matched_image": true,
+    "amazon_version_match": true,
+    "purchase_link": true,
+    "gallery_images": 1
+  },
+  {
+    "asin": "B0F7J5CC4X",
+    "path": "/products/legion-whey-concentrate-vanilla/",
+    "matched_image": true,
+    "amazon_version_match": false,
+    "purchase_link": false,
+    "gallery_images": 1
+  },
+  {
+    "asin": "B07176RL5T",
+    "path": "/products/sunwarrior-warrior-blend-unflavored/",
+    "matched_image": true,
+    "amazon_version_match": true,
+    "purchase_link": false,
+    "gallery_images": 1
+  },
+  {
+    "asin": "B01EXHI95S",
+    "path": "/products/legion-whey-isolate-unflavored/",
+    "matched_image": false,
+    "amazon_version_match": false,
+    "purchase_link": false,
+    "gallery_images": 0
+  }
+]

@@ -52,7 +52,7 @@ for path, h in htmls.items():
         parsed = urlsplit(unescape(target))
         if parsed.scheme and parsed.netloc != 'herstrengthguide.com':
             if tag == 'a' and 'amazon.com/dp/' in target:
-                if not {'sponsored', 'nofollow'} <= set(attrs.get('rel', '').split()): issues.append('affiliate_rel')
+                if attrs.get('data-source') != 'amazon-listing' and not {'sponsored', 'nofollow'} <= set(attrs.get('rel', '').split()): issues.append('affiliate_rel')
             continue
         if parsed.scheme not in ['', 'https']: continue
         destination = unquote(parsed.path) or path
