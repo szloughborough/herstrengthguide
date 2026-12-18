@@ -167,6 +167,9 @@
     ]
   ],
   "checks": [
+    "shared header geometry, typography and colors",
+    "active Product library navigation",
+    "desktop navigation and responsive menu",
     "image loading",
     "width",
     "gallery selection",

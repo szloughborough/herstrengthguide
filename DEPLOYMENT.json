@@ -3,15 +3,15 @@
   "account": "Szloughborough account",
   "worker": "her-strength-guide",
   "url": "https://her-strength-guide.szloughborough.workers.dev/",
-  "deployment_id": "87909a2dd8694f689b30249da29755e2",
-  "source_commit": "2f1122d",
+  "deployment_id": "5e0cba61d89e405785597c4d65fdaf72",
+  "source_commit": "438702c",
   "github": "https://github.com/szloughborough/herstrengthguide",
   "indexing": "production index,follow; preview noindex",
   "custom_domain": "https://herstrengthguide.com",
   "pages": 29,
   "product_pages": 11,
   "affiliate_products": 8,
-  "live_checks": "docs/product-guidance-live.json",
+  "live_checks": "docs/product-vi-live.json",
   "modified_on": "2026-12-18",
   "live_verified": true,
   "product_seo": "11 pages passed emitted-HTML SEO checks",
@@ -177,5 +177,6 @@
   "github_commit": "dee6c7f723cf6f105cf2b18553f005472d77602c",
   "github_sync": "2026-12-18: 220 website source/assets/documents files verified; original large PNGs and screenshot archives retained locally",
   "product_layout": "Interactive product gallery, comparison, photo guides and preparation steps across 11 profiles. 33 viewport checks and 80 production resource matches.",
-  "product_guidance": "Individual buying decisions, practical examples, comparisons and review checks for all 11 products."
+  "product_guidance": "Individual buying decisions, practical examples, comparisons and review checks for all 11 products.",
+  "product_vi": "Shared site header, navigation, brand colors and CTA styles. All 11 profiles checked against library at 1440, 768 and 390."
 }

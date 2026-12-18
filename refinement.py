@@ -15,7 +15,7 @@ def apply(pages, out):
         html = re.sub(r'<span class="number">.*?</span>', '', html, flags=re.S)
         html = html.replace('class="eyebrow"', 'class="product-brand"')
         current = path if path in ['/start-here/', '/protein/', '/creatine/', '/training/', '/reviews/', '/our-approach/'] else None
-        if path.startswith('/products/') or path.startswith('/reviews/'):
+        if path.startswith('/reviews/'):
             current = '/reviews/'
         if current:
             html = html.replace(f'<a href="{current}">', f'<a href="{current}" aria-current="page">', 1)

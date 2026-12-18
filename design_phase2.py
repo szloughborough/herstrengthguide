@@ -16,7 +16,8 @@ def apply(pages,out):
   if url in slugs:cards[url]=card
  for path,h in pages.items():
   h=h.replace('<header>','<header class="site-header"><div class="header-main">',1).replace('</header>','</div></header>',1)
-  h=h.replace('<nav id="primary-nav" aria-label="Main navigation">','<nav id="primary-nav" aria-label="Main navigation"><a href="/guides/">Guides</a><a href="/products/">Product library</a>',1)
+  library_state=' aria-current="page"' if path.startswith('/products/') else ''
+  h=h.replace('<nav id="primary-nav" aria-label="Main navigation">',f'<nav id="primary-nav" aria-label="Main navigation"><a href="/guides/">Guides</a><a href="/products/"{library_state}>Product library</a>',1)
   h=h.replace('</head>','<link rel="stylesheet" href="/design-phase2.css?v=1"><script src="/design-phase2.js?v=1" defer></script></head>')
   if path=='/':
    hero=re.search(r'<section class="hero">(.*?)</section>',h,re.S)

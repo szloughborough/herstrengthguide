@@ -155,8 +155,7 @@ def apply(pages,out,only=None):
         a=soup.new_tag('a',href='#purchase-decision',attrs={'class':'button'});a.string='Check purchase options' if buy else 'Return to version summary';final.append(a);main.append(final)
         render(main,asin,facts,PREPARATION,MISMATCH)
         h=h[:match.start()]+str(main)+h[match.end():]
-        h=h.replace('</head>','<link rel="stylesheet" href="/product-layout.css?v=showcase2"><script defer src="/product-gallery.js?v=2"></script></head>')
-        h=h.replace('</header>','</header><div class="guide-strip">Strength &amp; supplement guides for women 40+</div>',1)
+        h=h.replace('</head>','<link rel="stylesheet" href="/product-layout.css?v=brand3"><script defer src="/product-gallery.js?v=2"></script></head>')
         pages[path]=h
         report.append({'asin':asin,'path':path,'matched_image':bool(img),'amazon_version_match':asin not in MISMATCH,'purchase_link':bool(buy),'gallery_images':1 if img else 0})
     for asset in ['product-layout.css','product-gallery.js']:
